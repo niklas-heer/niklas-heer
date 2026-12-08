@@ -55,6 +55,7 @@ Outside work, I build open-source tools with a shared shape: **local-first, one 
 
 | Tool | What it solves |
 | :--- | :--- |
+| [**Morrow**](https://github.com/morrow-lang/morrow) | Tiny, statically typed, sandboxed language you can embed in 17 host languages or run as capability-gated scripts and typed configs. Static permission audits, stepped execution and bit-for-bit replay. ([Site](https://morrow-lang.org) · [Playground](https://morrow-lang.org/playground)) |
 | [**Slateyard**](https://github.com/niklas-heer/slateyard) | Coordinate parallel coding agents locally with expiring task leases, isolated Git worktrees and sandboxed Lua automations. |
 | [**Latchrun**](https://github.com/niklas-heer/latchrun) | Give approved commands scoped secrets from 1Password or `pass` without handing agents the vault. Replay-safe. |
 | [**vrdx**](https://github.com/niklas-heer/vrdx) | Engineering decision records in Markdown with stable IDs, explicit replacement chains, a local dashboard and agent context. |
@@ -77,7 +78,6 @@ Outside work, I build open-source tools with a shared shape: **local-first, one 
 - [**Sideporch**](https://github.com/niklas-heer/sideporch): self-hosted team chat in one Rust binary and one data directory, with Slack import and Lua automations. ([Live demo](https://sideporch-demo.fly.dev))
 - [**Takewise**](https://github.com/niklas-heer/takewise): record voiceover to picture on a Mac with a timed teleprompter and local `whisper.cpp` take checks. ([59s film](https://youtu.be/6kujiHjqDhg))
 - [**speed-comparison**](https://github.com/niklas-heer/speed-comparison): one π calculation across 75 implementations, with pinned toolchains and raw samples. ([Interactive site](https://speed-comparison.vercel.app/))
-- [**Morrow**](https://github.com/morrow-lang/morrow): a statically typed, functional programming language with Python-like syntax that compiles to native binaries.
 - [**Shoalow**](https://shoalow.fly.dev): a deep-sea card game for 2 to 10 players in the browser, with bots.
 - [**Overhead Overdrive**](https://overhead-overdrive.vercel.app): a 3D overhead-projector racing game set in my old school. ([The story behind it](https://nheer.com/posts/2026/09/2026-09-04_projector-racing/))
 - [**Spokn**](https://github.com/niklas-heer/spokn-tts): a macOS text-to-speech panel with karaoke-style highlighting. Swift and AppKit, no cloud.
