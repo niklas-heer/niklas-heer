@@ -18,9 +18,9 @@
   <a href="https://twitter.com/niklas_heer">X</a>
 </p>
 
-I lead Platform Engineering at [Tradebyte](https://www.tradebyte.com), where we build an Internal Developer Platform to help engineering teams ship software with less friction.
+I lead Platform Engineering at [Tradebyte](https://www.tradebyte.com). My team builds the internal platform our engineers use to ship software.
 
-Outside work, I build tools that work locally and keep their files readable in Git. I like small, focused utilities. This occasionally escalates into a programming language or a city builder for my dad's iPad.
+I like tools I can run locally and files I can read in Git. I usually set out to build something small. This occasionally escalates into a programming language or a city builder for my dad's iPad.
 
 ### Start here
 
@@ -29,7 +29,7 @@ Outside work, I build tools that work locally and keep their files readable in G
     <td width="50%" valign="top">
       <strong><a href="https://github.com/niklas-heer/zeile">Zeile</a></strong><br/>
       A native editor for Linux and macOS. Open the source of the file switcher, change it in Morrow and try it without restarting the editor.<br/>
-      <sub><a href="https://zeile.nheer.com/#studio">Try the plugin editor</a> · <a href="https://youtu.be/-THCfU3mV8U">Watch 4:35 film</a> · <a href="https://nheer.com/projects/zeile/">Project page</a></sub>
+      <sub><a href="https://zeile.nheer.com/#studio">Try the plugin editor</a> · <a href="https://youtu.be/-THCfU3mV8U">Watch the film (4:35)</a> · <a href="https://nheer.com/projects/zeile/">Project page</a></sub>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/niklas-heer/hafenkrone">Hafenkrone</a></strong><br/>
@@ -52,7 +52,7 @@ Outside work, I build tools that work locally and keep their files readable in G
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/niklas-heer/sceno">Sceno</a></strong><br/>
-      Declarative architecture diagrams in KDL that people and agents can validate and fix. Exports SVG, PNG, PDF, HTML and slide decks.<br/>
+      Describe an architecture diagram in KDL. Sceno flags crowded labels and awkward arrows, then suggests fixes you or a coding agent can apply.<br/>
       <sub><a href="https://nheer.com/projects/sceno/">Project page</a> · <a href="https://nheer.com/posts/2026/07/2026-07-19_diagrams-that-explain-themselves/">Read the story</a></sub>
     </td>
     <td width="50%" valign="top">
@@ -63,43 +63,46 @@ Outside work, I build tools that work locally and keep their files readable in G
   </tr>
 </table>
 
-### Coding agents & developer workflows
+### Languages and systems
 
-| Tool | What it solves |
+| Project | What you can do |
 | :--- | :--- |
 | [**Morrow**](https://github.com/morrow-lang/morrow) | Embed a small typed language in your app. Choose which functions scripts can call and replay recorded runs offline. [Try it in a game](https://morrow-lang.org/#game) · [Watch 55s film](https://youtu.be/xMgkaCNFiqE) |
-| [**Yearwood**](https://github.com/niklas-heer/yearwood) | An experimental embedded database. Replay a ticket sale with a corrected booking rule and see who would have got a seat. [See the example](https://nheer.com/projects/yearwood/) |
+| [**Yearwood**](https://github.com/niklas-heer/yearwood) | Replay a ticket sale in an experimental embedded database. Fix the booking rule and [see who would have got a seat](https://nheer.com/projects/yearwood/). |
 | [**Lithra**](https://github.com/niklas-heer/lithra) | Build a development shell and a bootable Linux guest from one Morrow recipe. [See two machines rebuild each other](https://nheer.com/projects/lithra/) |
-| [**Slateyard**](https://github.com/niklas-heer/slateyard) | Coordinate parallel coding agents locally with expiring task leases, isolated Git worktrees and sandboxed Lua automations. |
-| [**Latchrun**](https://github.com/niklas-heer/latchrun) | Give approved commands scoped secrets from 1Password or `pass` without handing agents the vault. Replay-safe. |
-| [**vrdx**](https://github.com/niklas-heer/vrdx) | Engineering decision records in Markdown with stable IDs, explicit replacement chains, a local dashboard and agent context. |
-| [**repot**](https://github.com/niklas-heer/repot) | Keep every Git checkout organised, current and portable: parallel status, fast-forward-only sync and an inline fuzzy picker. |
-| [**Sceno**](https://github.com/niklas-heer/sceno) | Architecture diagrams in KDL with layout diagnostics and fix hints that agents can check in a loop. |
+| [**speed-comparison**](https://github.com/niklas-heer/speed-comparison) | Compare 75 ways to calculate π. [Explore the timings](https://speed-comparison.vercel.app/) down to the source code, compiler versions and individual runs. |
 
-### Terminal, shell & desktop craft
+### Developer tools
 
-| Tool | What it solves |
+| Tool | What you can do |
 | :--- | :--- |
-| [**tdx**](https://github.com/niklas-heer/tdx) | Fast terminal todo manager for plain Markdown files, with Vim keys and `jq`-ready JSON output. |
 | [**zdeck**](https://github.com/niklas-heer/zdeck) | Find project tasks, open failures in your editor and compare command output in Bash or Zsh. [Try the demo](https://zdeck.nheer.com/) |
-| [**Focal**](https://github.com/niklas-heer/focal) | Native Markdown editor for macOS and Linux, built in Rust with GPUI. Render diagrams in place and review edits against Git. |
-| [**Kipferl**](https://github.com/niklas-heer/kipferl) | Write small CLI apps in a PocketPy Python subset and ship them as one standalone native executable. |
-| [**Quirl**](https://github.com/niklas-heer/quirl) | A Rust shell that keeps your Bash habits, adds Nushell-style typed data pipelines and embeds Lua. |
-| [**Keywink**](https://github.com/niklas-heer/Keywink) · [**Omarchy**](https://github.com/niklas-heer/omarchy-keywink) | Press one shortcut, then single keys to launch apps and actions on macOS or Omarchy Hyprland. Shared JSON config. |
+| [**repot**](https://github.com/niklas-heer/repot) | Check all your Git repositories at once and update the ones that can fast-forward. |
+| [**Slateyard**](https://github.com/niklas-heer/slateyard) | Run coding agents in parallel and give each one a task and its own Git worktree. |
+| [**Latchrun**](https://github.com/niklas-heer/latchrun) | Let an agent run approved commands with just the secrets each command needs from 1Password or `pass`. |
+| [**vrdx**](https://github.com/niklas-heer/vrdx) | Record engineering decisions in Markdown and trace which ones replaced earlier choices. |
+| [**Kipferl**](https://github.com/niklas-heer/kipferl) | Write a command-line tool in PocketPy's subset of Python and ship it as one native executable. |
+| [**Quirl**](https://github.com/niklas-heer/quirl) | Use familiar Bash syntax alongside typed data pipelines and Lua in a shell written in Rust. |
 
-### Self-hosted apps, media & off the clock
+### Apps
 
-- [**Sideporch**](https://github.com/niklas-heer/sideporch): self-hosted team chat in one Rust binary and one data directory, with Slack import and Lua automations. ([Live demo](https://sideporch-demo.fly.dev))
-- [**Takewise**](https://github.com/niklas-heer/takewise): record voiceover to picture on a Mac with a timed teleprompter and local `whisper.cpp` take checks. ([59s film](https://youtu.be/6kujiHjqDhg))
-- [**speed-comparison**](https://github.com/niklas-heer/speed-comparison): one π calculation across 75 implementations, with pinned toolchains and raw samples. ([Interactive site](https://speed-comparison.vercel.app/))
-- [**Shoalow**](https://shoalow.fly.dev): a deep-sea card game for 2 to 10 players in the browser, with bots.
-- [**Overhead Overdrive**](https://overhead-overdrive.vercel.app): a 3D overhead-projector racing game set in my old school. ([The story behind it](https://nheer.com/posts/2026/09/2026-09-04_projector-racing/))
-- [**Spokn**](https://github.com/niklas-heer/spokn-tts): a macOS text-to-speech panel with karaoke-style highlighting. Swift and AppKit, no cloud.
+| App | What you can do |
+| :--- | :--- |
+| [**Sideporch**](https://github.com/niklas-heer/sideporch) | Run your own team chat from one Rust binary and import your Slack history. [Try the demo](https://sideporch-demo.fly.dev) |
+| [**Takewise**](https://github.com/niklas-heer/takewise) | Record narration as your film plays on a Mac. Catch missed words and timing slips while you're still at the mic. [Watch 59s film](https://youtu.be/6kujiHjqDhg) |
+| [**Spokn**](https://github.com/niklas-heer/spokn-tts) | Select text on your Mac and press a shortcut. Spokn reads it aloud and highlights each word as it goes. |
+| [**Keywink**](https://github.com/niklas-heer/Keywink) · [**Omarchy**](https://github.com/niklas-heer/omarchy-keywink) | Launch apps with a few keystrokes. Use the same shortcuts on macOS and Omarchy. |
 
-Most CLI tools and macOS apps install from [**homebrew-tap**](https://github.com/niklas-heer/homebrew-tap) (`brew tap niklas-heer/tap`) or my signed [**`[nheer]` Arch / Omarchy repo**](https://github.com/niklas-heer/arch-repo). Find screenshots, short films, write-ups and project stats at [**nheer.com/projects**](https://nheer.com/projects/).
+### Browser games
 
-### Usually within reach
+[**Overhead Overdrive**](https://overhead-overdrive.vercel.app) lets you race an overhead projector through my old school. Hold Space as you turn, then let go for a burst of speed. [How I ended up building it](https://nheer.com/posts/2026/09/2026-09-04_projector-racing/)
 
-**Building tools:** Rust · Go · Python · TypeScript · Swift · Lua<br/>
-**Building platforms:** AWS · Docker · Kubernetes · [dotfiles](https://github.com/niklas-heer/dotfiles)<br/>
-**Away from the keyboard:** [A book](https://nheer.com/reading). Often followed by another book.
+[**Shoalow**](https://shoalow.fly.dev) is a deep-sea card game for 2 to 10 players. The lowest score wins. Pearl clams are worth −2, anglerfish are worth 12, and you will meet them. Play with friends or bots.
+
+### Tools and setup
+
+You can install most of my tools from my [Homebrew tap](https://github.com/niklas-heer/homebrew-tap) (`brew tap niklas-heer/tap`) or [signed Arch Linux repository](https://github.com/niklas-heer/arch-repo). My [dotfiles](https://github.com/niklas-heer/dotfiles) cover macOS and Linux.
+
+I work with Rust, Go, Python, TypeScript, Swift and Lua, plus AWS, Docker and Kubernetes.
+
+[All projects](https://nheer.com/projects/) · [What I write](https://nheer.com/posts) · [What I read](https://nheer.com/reading)
