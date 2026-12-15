@@ -96,7 +96,7 @@ def latest(records, limit):
 
 
 def render(projects, stats, feed, selected):
-    commits, releases, films = [], [], []
+    commits, releases, videos = [], [], []
     for repo, project in projects.items():
         data = stats[repo]
         if data["isPrivate"] or data["isArchived"]:
@@ -110,14 +110,14 @@ def render(projects, stats, feed, selected):
             link = f"{url}/releases/tag/{quote(tag, safe='')}"
             releases.append((release["publishedAt"], f"[{title} {label(tag)}]({link})"))
         video = project.get("video") or {}
-        if video.get("kind") == "film" and "youtube" in video:
+        if "youtube" in video:
             video_id = video["youtube"]
             if not re.fullmatch(r"[a-zA-Z0-9_-]{11}", video_id):
                 raise ValueError("Unexpected film ID")
-            films.append((str(video["published"]), f"[{title}](https://youtu.be/{video_id})"))
+            videos.append((str(video["published"]), f"[{title}](https://youtu.be/{video_id})"))
 
     articles = posts(feed)
-    if not all((commits, releases, films, articles)):
+    if not all((commits, releases, videos, articles)):
         raise ValueError("Missing activity. Keeping the last successful update.")
     new_posts = [post for post in articles if post not in selected]
     rows = [
@@ -125,7 +125,7 @@ def render(projects, stats, feed, selected):
         "| :--- | :--- |",
         f"| Recent commits | {latest(commits, 3)} |",
         f"| Releases | {latest(releases, 2)} |",
-        f"| Films | {latest(films, 2)} |",
+        f"| Videos | {latest(videos, 2)} |",
     ]
     if new_posts:
         rows.append(f"| Posts | {' · '.join(new_posts)} |")

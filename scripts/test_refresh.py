@@ -49,7 +49,7 @@ class TestProfile(unittest.TestCase):
         self.assertLess(block.index("[Tool 3]"), block.index("[Tool 1]"))
         self.assertLess(block.index("Tool 1 v1"), block.index("Tool 2 v1"))
         self.assertNotIn("Tool 3 v1", block)
-        self.assertIn("abc12345673", block)
+        self.assertIn("| Videos | [Tool 3](https://youtu.be/abc12345673)", block)
         self.assertNotIn("abc12345671", block)
         self.assertIn(r"A new \[post\] \| &lt;tag&gt;", block)
         self.assertNotIn("Selected", block)
