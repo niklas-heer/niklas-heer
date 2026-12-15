@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://nheer.com">Website</a> ·
-  <a href="https://nheer.com/projects">Projects</a> ·
+  <a href="https://nheer.com/projects/">Projects</a> ·
   <a href="https://nheer.com/posts">Writing</a> ·
   <a href="https://nheer.com/reading">Reading</a> ·
   <a href="https://www.youtube.com/@NiklasHeer">YouTube</a> ·
@@ -20,15 +20,27 @@
 
 I lead Platform Engineering at [Tradebyte](https://www.tradebyte.com), where we build an Internal Developer Platform to help engineering teams ship software with less friction.
 
-Outside work, I build open-source tools with a shared shape: **local-first, one binary, plain files you can read in Git, and usable by people and coding agents alike.** I like small, focused utilities. This occasionally escalates into building a shell, or a programming language.
+Outside work, I build tools that work locally and keep their files readable in Git. I like small, focused utilities. This occasionally escalates into a programming language or a city builder for my dad's iPad.
 
 ### Start here
 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <strong><a href="https://github.com/niklas-heer/zeile">Zeile</a></strong><br/>
+      A native editor for Linux and macOS. Open the source of the file switcher, change it in Morrow and try it without restarting the editor.<br/>
+      <sub><a href="https://zeile.nheer.com/#studio">Try the plugin editor</a> · <a href="https://youtu.be/-THCfU3mV8U">Watch 4:35 film</a> · <a href="https://nheer.com/projects/zeile/">Project page</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/niklas-heer/hafenkrone">Hafenkrone</a></strong><br/>
+      A peaceful island game in German. Build a harbour town, keep the weavers supplied with wool and throw a festival. Play on iPad or desktop.<br/>
+      <sub><a href="https://hafenkrone.heer.family/">Play in the browser</a> · <a href="https://nheer.com/posts/2026/12/2026-12-15_hafenkrone/">Read the story</a> · <a href="https://nheer.com/projects/hafenkrone/">Project page</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <strong><a href="https://github.com/niklas-heer/focal">Focal</a></strong><br/>
-      Review Markdown and agent edits in a calm, native Mac editor you open from the terminal. Word-by-word diffs, review notes and untouched file saving.<br/>
+      Review Markdown edits word by word in a native editor for macOS and Linux. Leave notes for your agent without changing the document.<br/>
       <sub><a href="https://youtu.be/RAGhqeU2rJ0">Watch 55s film</a> · <a href="https://nheer.com/projects/focal/">Project page</a></sub>
     </td>
     <td width="50%" valign="top">
@@ -45,7 +57,7 @@ Outside work, I build open-source tools with a shared shape: **local-first, one 
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/niklas-heer/kindred">Kindred</a></strong><br/>
-      A self-hosted family tree the whole family can share and add to: portraits, stories, photographs, a daily quiz and printable books.<br/>
+      A self-hosted family tree. Add stories, photographs and scanned records together, then print a family book or export the tree to Gramps.<br/>
       <sub><a href="https://youtu.be/UoeDqWzIjes">Watch 55s film</a> · <a href="https://kindred-demo.niklas-heer.workers.dev">Live demo</a> · <a href="https://nheer.com/projects/kindred/">Project page</a></sub>
     </td>
   </tr>
@@ -55,7 +67,9 @@ Outside work, I build open-source tools with a shared shape: **local-first, one 
 
 | Tool | What it solves |
 | :--- | :--- |
-| [**Morrow**](https://github.com/morrow-lang/morrow) | Tiny, statically typed, sandboxed language you can embed in 17 host languages or run as capability-gated scripts and typed configs. Static permission audits, stepped execution and bit-for-bit replay. ([Site](https://morrow-lang.org) · [Playground](https://morrow-lang.org/playground)) |
+| [**Morrow**](https://github.com/morrow-lang/morrow) | Embed a small typed language in your app. Choose which functions scripts can call and replay recorded runs offline. [Try it in a game](https://morrow-lang.org/#game) · [Watch 55s film](https://youtu.be/xMgkaCNFiqE) |
+| [**Yearwood**](https://github.com/niklas-heer/yearwood) | An experimental embedded database. Replay a ticket sale with a corrected booking rule and see who would have got a seat. [See the example](https://nheer.com/projects/yearwood/) |
+| [**Lithra**](https://github.com/niklas-heer/lithra) | Build a development shell and a bootable Linux guest from one Morrow recipe. [See two machines rebuild each other](https://nheer.com/projects/lithra/) |
 | [**Slateyard**](https://github.com/niklas-heer/slateyard) | Coordinate parallel coding agents locally with expiring task leases, isolated Git worktrees and sandboxed Lua automations. |
 | [**Latchrun**](https://github.com/niklas-heer/latchrun) | Give approved commands scoped secrets from 1Password or `pass` without handing agents the vault. Replay-safe. |
 | [**vrdx**](https://github.com/niklas-heer/vrdx) | Engineering decision records in Markdown with stable IDs, explicit replacement chains, a local dashboard and agent context. |
@@ -67,8 +81,8 @@ Outside work, I build open-source tools with a shared shape: **local-first, one 
 | Tool | What it solves |
 | :--- | :--- |
 | [**tdx**](https://github.com/niklas-heer/tdx) | Fast terminal todo manager for plain Markdown files, with Vim keys and `jq`-ready JSON output. |
-| [**zdeck**](https://github.com/niklas-heer/zdeck) | Fish-style completions, Up-key history recall and a fuzzy file picker wrapped around your real `.zshrc`. |
-| [**Focal**](https://github.com/niklas-heer/focal) | Native macOS Markdown editor written in Rust on GPUI. Live rendering, diagrams in place and review notes for agents. |
+| [**zdeck**](https://github.com/niklas-heer/zdeck) | Find project tasks, open failures in your editor and compare command output in Bash or Zsh. [Try the demo](https://zdeck.nheer.com/) |
+| [**Focal**](https://github.com/niklas-heer/focal) | Native Markdown editor for macOS and Linux, built in Rust with GPUI. Render diagrams in place and review edits against Git. |
 | [**Kipferl**](https://github.com/niklas-heer/kipferl) | Write small CLI apps in a PocketPy Python subset and ship them as one standalone native executable. |
 | [**Quirl**](https://github.com/niklas-heer/quirl) | A Rust shell that keeps your Bash habits, adds Nushell-style typed data pipelines and embeds Lua. |
 | [**Keywink**](https://github.com/niklas-heer/Keywink) · [**Omarchy**](https://github.com/niklas-heer/omarchy-keywink) | Press one shortcut, then single keys to launch apps and actions on macOS or Omarchy Hyprland. Shared JSON config. |
@@ -82,7 +96,7 @@ Outside work, I build open-source tools with a shared shape: **local-first, one 
 - [**Overhead Overdrive**](https://overhead-overdrive.vercel.app): a 3D overhead-projector racing game set in my old school. ([The story behind it](https://nheer.com/posts/2026/09/2026-09-04_projector-racing/))
 - [**Spokn**](https://github.com/niklas-heer/spokn-tts): a macOS text-to-speech panel with karaoke-style highlighting. Swift and AppKit, no cloud.
 
-Most CLI tools and macOS apps install from [**homebrew-tap**](https://github.com/niklas-heer/homebrew-tap) (`brew tap niklas-heer/tap`) or my signed [**`[nheer]` Arch / Omarchy repo**](https://github.com/niklas-heer/arch-repo). Every project has pictures, short films, write-ups and live stats at [**nheer.com/projects**](https://nheer.com/projects).
+Most CLI tools and macOS apps install from [**homebrew-tap**](https://github.com/niklas-heer/homebrew-tap) (`brew tap niklas-heer/tap`) or my signed [**`[nheer]` Arch / Omarchy repo**](https://github.com/niklas-heer/arch-repo). Find screenshots, short films, write-ups and project stats at [**nheer.com/projects**](https://nheer.com/projects/).
 
 ### Usually within reach
 
