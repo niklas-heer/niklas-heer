@@ -1,118 +1,84 @@
-<p align="center">
-  <a href="https://nheer.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset="assets/header-light.png">
-      <img src="assets/header-dark.png" width="100%" alt="Niklas Heer: Less friction. More building. Engineering Manager at Tradebyte and developer tools maker.">
-    </picture>
-  </a>
-</p>
+<a href="https://nheer.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.png">
+    <img src="assets/header-dark.png" width="100%" alt="Niklas Heer, platform engineering and developer tools. Ansbach, Germany.">
+  </picture>
+</a>
 
-<p align="center">
-  <a href="https://nheer.com">Website</a> ·
-  <a href="https://nheer.com/projects/">Projects</a> ·
-  <a href="https://nheer.com/posts">Writing</a> ·
-  <a href="https://nheer.com/reading">Reading</a> ·
-  <a href="https://www.youtube.com/@NiklasHeer">YouTube</a> ·
-  <a href="https://bsky.app/profile/nheer.bsky.social">Bluesky</a> ·
-  <a href="https://twitter.com/niklas_heer">X</a>
-</p>
+I'm an Engineering Manager at [Tradebyte](https://www.tradebyte.com). I lead the team that builds our internal developer platform.
 
-I'm an Engineering Manager at [Tradebyte](https://www.tradebyte.com). I lead the team that builds and runs our internal developer platform.
+I wanted to tick off Markdown checklists in the terminal, so I wrote [tdx](https://github.com/niklas-heer/tdx). I wanted a programmable editor. I ended up writing the editor and the language.
 
-I like tools I can run locally and files I can read in Git. I usually set out to build something small. This occasionally escalates into a programming language or a city builder for my dad's iPad.
+My dad couldn't remember which Anno game he liked best. I tried to help him find it. [That got a little out of hand.](https://nheer.com/posts/2026/12/2026-12-15_hafenkrone/)
 
-### Start here
+### Four projects to try
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/niklas-heer/zeile">Zeile</a></strong><br/>
-      A native editor for Linux and macOS. Open the source of the file switcher, change it in Morrow and try it without restarting the editor.<br/>
-      <sub><a href="https://zeile.nheer.com/#studio">Try the plugin editor</a> · <a href="https://youtu.be/-THCfU3mV8U">Watch the film (4:35)</a> · <a href="https://nheer.com/projects/zeile/">Project page</a></sub>
+      <a href="https://hafenkrone.heer.family/"><img src="assets/hafenkrone.jpg" width="100%" alt="Kapland's harbour, farms and red roofs, with Hafenkrone's building menu open"></a>
+      <p><strong><a href="https://github.com/niklas-heer/hafenkrone">Hafenkrone</a></strong> · A peaceful city builder for my dad's iPad. A shortage of wool is quite enough trouble for one island.</p>
+      <a href="https://hafenkrone.heer.family/">Play in German</a> · <a href="https://nheer.com/projects/hafenkrone/">See the island</a>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/niklas-heer/hafenkrone">Hafenkrone</a></strong><br/>
-      A peaceful island game in German. Build a harbour town, keep the weavers supplied with wool and throw a festival. Play on iPad or desktop.<br/>
-      <sub><a href="https://hafenkrone.heer.family/">Play in the browser</a> · <a href="https://nheer.com/posts/2026/12/2026-12-15_hafenkrone/">Read the story</a> · <a href="https://nheer.com/projects/hafenkrone/">Project page</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/niklas-heer/focal">Focal</a></strong><br/>
-      Review Markdown edits word by word in a native editor for macOS and Linux. Leave notes for your agent without changing the document.<br/>
-      <sub><a href="https://youtu.be/RAGhqeU2rJ0">Watch 55s film</a> · <a href="https://nheer.com/projects/focal/">Project page</a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/niklas-heer/tdx">tdx</a></strong><br/>
-      Tick off your <code>todo.md</code> checklists from the terminal with Vim-style keys, sections, filters and scriptable JSON. Your tasks stay plain Markdown.<br/>
-      <sub><a href="https://youtu.be/Z2-yN1zXzK4">Watch 59s film</a> · <a href="https://nheer.com/projects/tdx/">Project page</a></sub>
+      <a href="https://morrow-lang.org/#game"><img src="assets/morrow.png" width="100%" alt="Five creatures following a rule written in Morrow as they forage for food"></a>
+      <p><strong><a href="https://github.com/morrow-lang/morrow">Morrow</a></strong> · A language you can embed in an app. Change one rule and see how many creatures survive 100 turns.</p>
+      <a href="https://morrow-lang.org/#game">Change the rule</a> · <a href="https://youtu.be/xMgkaCNFiqE">Watch 0:55</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/niklas-heer/sceno">Sceno</a></strong><br/>
-      Describe an architecture diagram in KDL. Sceno flags crowded labels and awkward arrows, then suggests fixes you or a coding agent can apply.<br/>
-      <sub><a href="https://nheer.com/projects/sceno/">Project page</a> · <a href="https://nheer.com/posts/2026/07/2026-07-19_diagrams-that-explain-themselves/">Read the story</a></sub>
+      <a href="https://zeile.nheer.com/#studio"><img src="assets/zeile.webp" width="100%" alt="Zeile showing the source of the file switcher beside a preview of the unsaved files filter"></a>
+      <p><strong><a href="https://github.com/niklas-heer/zeile">Zeile</a></strong> · A native editor for Linux and macOS. Open the file switcher's source, change it and try it without restarting.</p>
+      <a href="https://zeile.nheer.com/#studio">Try the plugin editor</a> · <a href="https://youtu.be/-THCfU3mV8U">Watch 4:35</a>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/niklas-heer/kindred">Kindred</a></strong><br/>
-      A self-hosted family tree. Add stories, photographs and scanned records together, then print a family book or export the tree to Gramps.<br/>
-      <sub><a href="https://youtu.be/UoeDqWzIjes">Watch 55s film</a> · <a href="https://kindred-demo.niklas-heer.workers.dev">Live demo</a> · <a href="https://nheer.com/projects/kindred/">Project page</a></sub>
+      <a href="https://kindred-demo.niklas-heer.workers.dev"><img src="assets/kindred.webp" width="100%" alt="Kindred's family tree showing portraits and coats of arms for an invented royal family"></a>
+      <p><strong><a href="https://github.com/niklas-heer/kindred">Kindred</a></strong> · A family tree you host yourself. Relatives can put a name to an old photograph and tell the story behind it.</p>
+      <a href="https://kindred-demo.niklas-heer.workers.dev">Explore the demo</a> · <a href="https://youtu.be/UoeDqWzIjes">Watch 0:55</a>
     </td>
   </tr>
 </table>
 
-### Languages and systems
+### How the projects fit together
 
-| Project | What you can do |
-| :--- | :--- |
-| [**Morrow**](https://github.com/morrow-lang/morrow) | Embed a small typed language in your app. Choose which functions scripts can call and replay recorded runs offline. [Try it in a game](https://morrow-lang.org/#game) · [Watch 55s film](https://youtu.be/xMgkaCNFiqE) |
-| [**Yearwood**](https://github.com/niklas-heer/yearwood) | Replay a ticket sale in an experimental embedded database. Fix the booking rule and [see who would have got a seat](https://nheer.com/projects/yearwood/). |
-| [**Lithra**](https://github.com/niklas-heer/lithra) | Build a development shell and a bootable Linux guest from one Morrow recipe. [See two machines rebuild each other](https://nheer.com/projects/lithra/) |
-| [**speed-comparison**](https://github.com/niklas-heer/speed-comparison) | Compare 75 ways to calculate π. [Explore the timings](https://speed-comparison.vercel.app/) down to the source code, compiler versions and individual runs. |
+In Zeile, change `ONLY_UNSAVED` to `true` and the file switcher hides everything you've saved. I use the same language, Morrow, for the booking rule in [Yearwood](https://nheer.com/projects/yearwood/) and the Linux recipes in [Lithra](https://nheer.com/projects/lithra/).
 
-### Developer tools
+<a href="https://morrow-lang.org/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/morrow-map-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/morrow-map-light.png">
+    <img src="assets/morrow-map-dark.png" width="100%" alt="Morrow powers Zeile's file switcher, Yearwood's booking rule and Lithra's Linux recipes.">
+  </picture>
+</a>
 
-| Tool | What you can do |
-| :--- | :--- |
-| [**zdeck**](https://github.com/niklas-heer/zdeck) | Find project tasks, open failures in your editor and compare command output in Bash or Zsh. [Try the demo](https://zdeck.nheer.com/) |
-| [**repot**](https://github.com/niklas-heer/repot) | Check all your Git repositories at once and update the ones that can fast-forward. |
-| [**Slateyard**](https://github.com/niklas-heer/slateyard) | Run coding agents in parallel and give each one a task and its own Git worktree. |
-| [**Latchrun**](https://github.com/niklas-heer/latchrun) | Let an agent run approved commands with just the secrets each command needs from 1Password or `pass`. |
-| [**vrdx**](https://github.com/niklas-heer/vrdx) | Record engineering decisions in Markdown and trace which ones replaced earlier choices. |
-| [**Kipferl**](https://github.com/niklas-heer/kipferl) | Write a command-line tool in PocketPy's subset of Python and ship it as one native executable. |
-| [**Quirl**](https://github.com/niklas-heer/quirl) | Use familiar Bash syntax alongside typed data pipelines and Lua in a shell written in Rust. |
-
-### Apps
-
-| App | What you can do |
-| :--- | :--- |
-| [**Sideporch**](https://github.com/niklas-heer/sideporch) | Host team chat with Docker or a single Rust binary. Import your Slack history and automate tasks with Lua. [Try the demo](https://sideporch-demo.fly.dev) |
-| [**Takewise**](https://github.com/niklas-heer/takewise) | Record narration as your film plays on a Mac. Catch missed words and timing slips while you're still at the mic. [Watch 59s film](https://youtu.be/6kujiHjqDhg) |
-| [**Spokn**](https://github.com/niklas-heer/spokn-tts) | Select text on your Mac and press a shortcut. Spokn reads it aloud and highlights each word as it goes. |
-| [**Keywink**](https://github.com/niklas-heer/Keywink) · [**Omarchy**](https://github.com/niklas-heer/omarchy-keywink) | Launch apps with a few keystrokes. Use the same shortcuts on macOS and Omarchy. |
-
-### Browser games
-
-[**Overhead Overdrive**](https://overhead-overdrive.vercel.app) lets you race an overhead projector through my old school. Hold Space as you turn, then let go for a burst of speed. [How I ended up building it](https://nheer.com/posts/2026/09/2026-09-04_projector-racing/)
-
-[**Shoalow**](https://shoalow.fly.dev) is a deep-sea card game for 2 to 10 players. The lowest score wins. Pearl clams are worth −2, anglerfish are worth 12, and you will meet them. Play with friends or bots.
+I built [Focal](https://github.com/niklas-heer/focal) and [Takewise](https://github.com/niklas-heer/takewise) in Rust with GPUI. I used Takewise to record the voiceovers for [Focal's film](https://youtu.be/RAGhqeU2rJ0) and [its own](https://youtu.be/6kujiHjqDhg).
 
 ### Building platforms
 
-At **Tradebyte**, we brought 17 applications onto our self-service platform in one year. We used GitLab CI and Argo CD to deploy to Kubernetes on AWS (EKS), Aurora for databases and Vault for secrets.
+At Tradebyte I've led up to 26 people across three teams and grown our platform team from five engineers to eleven. In one year we brought 17 applications onto our self-service platform using AWS, Kubernetes, GitLab CI and Argo CD.
 
-My [homelab](https://nheer.com/projects/homelab/) started with a chat app for my parents. I use Pulumi with Python to set up a Talos Linux cluster on Hetzner Cloud. Argo CD keeps the apps in sync with Git.
+My [homelab](https://nheer.com/projects/homelab/) started with a chat app for my parents. Today it also runs my [programming language benchmarks](https://speed-comparison.vercel.app/). I use Pulumi with Python to provision the machines on Hetzner Cloud.
 
-[My website](https://nheer.com/projects/nheer-io/) runs on Cloudflare Workers. GitHub Actions tests and deploys the Astro site. A scheduled Worker updates the project stats in D1 every three hours.
+[My website](https://nheer.com/projects/nheer-io/) runs on Cloudflare Workers. Every three hours a Worker updates my reading, listening and project stats in D1.
 
-### Building tools
+### Selected writing
 
-I built **Focal** and **Takewise** in Rust with GPUI. I used Takewise to record the voiceovers for [Focal's film](https://youtu.be/RAGhqeU2rJ0) and [its own](https://youtu.be/6kujiHjqDhg).
+- [A city builder for my dad, in 1.12 billion tokens](https://nheer.com/posts/2026/12/2026-12-15_hafenkrone/)
+- [Stopping rogue scripts before they run](https://nheer.com/posts/2026/12/2026-12-10_stopping-rogue-scripts-before-they-run/)
+- [Why my parents use my homelab](https://nheer.com/posts/2026/09/2026-09-07_homelab-for-the-family/)
 
-I use Go for terminal tools like **tdx**, Swift for Mac apps like **Spokn**, and TypeScript with Three.js for **Hafenkrone**. **Zeile** runs plugins written in my own language, **Morrow**. Even the file switcher is a plugin.
+### Recent activity
 
-I use mise to pin tool versions and chezmoi to manage my [dotfiles](https://github.com/niklas-heer/dotfiles) across macOS and Omarchy Linux. You can install most of my tools from my [Homebrew tap](https://github.com/niklas-heer/homebrew-tap) (`brew tap niklas-heer/tap`) or [signed Arch Linux repository](https://github.com/niklas-heer/arch-repo).
+<!-- activity:start -->
+| On GitHub | [28 public projects](https://nheer.com/projects/) |
+| :--- | :--- |
+| Recent commits | [dotfiles](https://github.com/niklas-heer/dotfiles) · [Hafenkrone](https://github.com/niklas-heer/hafenkrone) · [nheer.com](https://github.com/niklas-heer/nheer.io) |
+| Releases | [Zeile v1.6.0](https://github.com/niklas-heer/zeile/releases/tag/v1.6.0) · [Morrow v1.4.1](https://github.com/morrow-lang/morrow/releases/tag/v1.4.1) |
+| Films | [Zeile](https://youtu.be/-THCfU3mV8U) · [Morrow](https://youtu.be/xMgkaCNFiqE) |
+<!-- activity:end -->
 
-[All projects](https://nheer.com/projects/) · [What I write](https://nheer.com/posts) · [What I read](https://nheer.com/reading)
+I distribute most of my tools through [Homebrew](https://github.com/niklas-heer/homebrew-tap) or my [Arch Linux repository](https://github.com/niklas-heer/arch-repo). I manage my macOS and Linux [dotfiles](https://github.com/niklas-heer/dotfiles) with chezmoi and record engineering decisions with [vrdx](https://github.com/niklas-heer/vrdx).
+
+[All projects](https://nheer.com/projects/) · [Writing](https://nheer.com/posts/) · [Reading](https://nheer.com/reading/) · [LinkedIn](https://linkedin.com/in/niklas-heer-b89364b8) · [YouTube](https://www.youtube.com/@NiklasHeer) · [Bluesky](https://bsky.app/profile/nheer.bsky.social) · [X](https://twitter.com/niklas_heer)
