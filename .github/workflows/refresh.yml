@@ -1,0 +1,33 @@
+name: Refresh profile
+on:
+  schedule:
+    - cron: "27 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: refresh-profile
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: false
+      - name: Refresh public activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: uv run scripts/refresh.py
+      - name: Publish changes
+        run: |
+          git diff --check -- README.md
+          if git diff --quiet -- README.md; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs(profile): refresh recent activity" -- README.md
+          git push origin HEAD:master
