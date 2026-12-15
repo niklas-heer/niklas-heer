@@ -18,7 +18,7 @@
   <a href="https://twitter.com/niklas_heer">X</a>
 </p>
 
-I lead Platform Engineering at [Tradebyte](https://www.tradebyte.com). My team builds the internal platform our engineers use to ship software.
+I'm an Engineering Manager at [Tradebyte](https://www.tradebyte.com). I lead the team that builds and runs our internal developer platform.
 
 I like tools I can run locally and files I can read in Git. I usually set out to build something small. This occasionally escalates into a programming language or a city builder for my dad's iPad.
 
@@ -88,7 +88,7 @@ I like tools I can run locally and files I can read in Git. I usually set out to
 
 | App | What you can do |
 | :--- | :--- |
-| [**Sideporch**](https://github.com/niklas-heer/sideporch) | Run your own team chat from one Rust binary and import your Slack history. [Try the demo](https://sideporch-demo.fly.dev) |
+| [**Sideporch**](https://github.com/niklas-heer/sideporch) | Host team chat with Docker or a single Rust binary. Import your Slack history and automate tasks with Lua. [Try the demo](https://sideporch-demo.fly.dev) |
 | [**Takewise**](https://github.com/niklas-heer/takewise) | Record narration as your film plays on a Mac. Catch missed words and timing slips while you're still at the mic. [Watch 59s film](https://youtu.be/6kujiHjqDhg) |
 | [**Spokn**](https://github.com/niklas-heer/spokn-tts) | Select text on your Mac and press a shortcut. Spokn reads it aloud and highlights each word as it goes. |
 | [**Keywink**](https://github.com/niklas-heer/Keywink) · [**Omarchy**](https://github.com/niklas-heer/omarchy-keywink) | Launch apps with a few keystrokes. Use the same shortcuts on macOS and Omarchy. |
@@ -99,10 +99,20 @@ I like tools I can run locally and files I can read in Git. I usually set out to
 
 [**Shoalow**](https://shoalow.fly.dev) is a deep-sea card game for 2 to 10 players. The lowest score wins. Pearl clams are worth −2, anglerfish are worth 12, and you will meet them. Play with friends or bots.
 
-### Tools and setup
+### Building platforms
 
-You can install most of my tools from my [Homebrew tap](https://github.com/niklas-heer/homebrew-tap) (`brew tap niklas-heer/tap`) or [signed Arch Linux repository](https://github.com/niklas-heer/arch-repo). My [dotfiles](https://github.com/niklas-heer/dotfiles) cover macOS and Linux.
+At **Tradebyte**, we brought 17 applications onto our self-service platform in one year. We used GitLab CI and Argo CD to deploy to Kubernetes on AWS (EKS), Aurora for databases and Vault for secrets.
 
-I work with Rust, Go, Python, TypeScript, Swift and Lua, plus AWS, Docker and Kubernetes.
+My [homelab](https://nheer.com/projects/homelab/) started with a chat app for my parents. I use Pulumi with Python to set up a Talos Linux cluster on Hetzner Cloud. Argo CD keeps the apps in sync with Git.
+
+[My website](https://nheer.com/projects/nheer-io/) runs on Cloudflare Workers. GitHub Actions tests and deploys the Astro site. A scheduled Worker updates the project stats in D1 every three hours.
+
+### Building tools
+
+I built **Focal** and **Takewise** in Rust with GPUI. I used Takewise to record the voiceovers for [Focal's film](https://youtu.be/RAGhqeU2rJ0) and [its own](https://youtu.be/6kujiHjqDhg).
+
+I use Go for terminal tools like **tdx**, Swift for Mac apps like **Spokn**, and TypeScript with Three.js for **Hafenkrone**. **Zeile** runs plugins written in my own language, **Morrow**. Even the file switcher is a plugin.
+
+I use mise to pin tool versions and chezmoi to manage my [dotfiles](https://github.com/niklas-heer/dotfiles) across macOS and Omarchy Linux. You can install most of my tools from my [Homebrew tap](https://github.com/niklas-heer/homebrew-tap) (`brew tap niklas-heer/tap`) or [signed Arch Linux repository](https://github.com/niklas-heer/arch-repo).
 
 [All projects](https://nheer.com/projects/) · [What I write](https://nheer.com/posts) · [What I read](https://nheer.com/reading)
