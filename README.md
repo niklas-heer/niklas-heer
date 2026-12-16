@@ -23,7 +23,7 @@ I like small tools that work on plain text files. I write most of them in Rust o
 
 <p align="center">
   <a href="https://zeile.nheer.io/#studio"><img src="assets/zeile.webp" width="24%" alt="Build a Zeile plugin in the browser"></a>
-  <a href="https://hafenkrone.heer.family/"><img src="assets/hafenkrone.jpg" width="24%" alt="Play Hafenkrone in German"></a>
+  <a href="https://hafenkrone.heer.family/"><img src="assets/hafenkrone.jpg" width="24%" alt="Play Hafenkrone in German or English"></a>
   <a href="https://morrow-lang.org/#game"><img src="assets/morrow.png" width="24%" alt="Change a game rule in Morrow"></a>
   <a href="https://kindred.nheer.io/"><img src="assets/kindred.webp" width="24%" alt="Explore Kindred’s sample family tree"></a>
 </p>
@@ -48,7 +48,7 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | [**Yearwood**](https://github.com/niklas-heer/yearwood) | Experimental database. Branch the history and [replay a ticket sale](https://yearwood.nheer.io/#demo) after a bug fix. |
 | [**Lithra**](https://github.com/niklas-heer/lithra) | Builds bootable Linux systems from Morrow recipes. [How two VMs rebuild each other](https://nheer.com/projects/lithra/) |
 | [**Quirl**](https://github.com/niklas-heer/quirl) | Rust shell with Bash syntax, typed pipelines and Lua plugins. |
-| [**Kipferl**](https://github.com/niklas-heer/kipferl) | Turns a Python script written for PocketPy into a standalone executable. |
+| [**Kipferl**](https://github.com/niklas-heer/kipferl) | [Try a Python-style script](https://www.kipferl.dev/#try) and see how to ship it as one executable. [Video](https://www.kipferl.dev/#demo) |
 | [**speed-comparison**](https://github.com/niklas-heer/speed-comparison) | 75 ways to calculate π. [Timings and source code](https://speed-comparison.nheer.io/) · [Video](https://youtu.be/MXUVgy7btSo) |
 
 ### Developer tools
@@ -57,7 +57,7 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | :--- | :--- |
 | [**tdx**](https://github.com/niklas-heer/tdx) | Terminal UI for the checkboxes in `todo.md`. Vim keys and JSON output. [Try it](https://tdx.nheer.io/#demo) · [Video](https://youtu.be/Z2-yN1zXzK4) |
 | [**zdeck**](https://github.com/niklas-heer/zdeck) | Completions, history search and a project task picker for Bash and Zsh. [Demo](https://zdeck.nheer.io/#demo) |
-| [**repot**](https://github.com/niklas-heer/repot) | Checks all your Git repositories at once. Only fast-forwards local branches. |
+| [**repot**](https://github.com/niklas-heer/repot) | [Preview a sync](https://repot.nheer.io/#demo) across four Git repositories and see which ones can fast-forward. [Video](https://nheer.com/assets/projects/repot/demo.mp4) |
 | [**Sceno**](https://github.com/niklas-heer/sceno) | [Repair a diagram](https://sceno.nheer.io/#demo) and see what changed in the KDL. [Examples](https://nheer.com/posts/2026/07/2026-07-19_diagrams-that-explain-themselves/) |
 | [**vrdx**](https://github.com/niklas-heer/vrdx) | [Trace a decision](https://vrdx.nheer.io/#demo) through its Markdown history and see why it was replaced. |
 | [**Slateyard**](https://github.com/niklas-heer/slateyard) | Runs coding agents in parallel, each with a task and a separate Git worktree. |
@@ -67,7 +67,7 @@ I like small tools that work on plain text files. I write most of them in Rust o
 
 | Project | Description |
 | :--- | :--- |
-| [**Hafenkrone**](https://github.com/niklas-heer/hafenkrone) | A peaceful island city builder I made for my dad's iPad. [Play in German](https://hafenkrone.heer.family/) |
+| [**Hafenkrone**](https://github.com/niklas-heer/hafenkrone) | A peaceful island city builder I made for my dad's iPad. [Play in German or English](https://hafenkrone.heer.family/) |
 | [**Overhead Overdrive**](https://github.com/niklas-heer/overhead-overdrive) | Race an overhead projector through my old school. [Play](https://overhead-overdrive.nheer.io/) · [The story](https://nheer.com/posts/2026/09/2026-09-04_projector-racing/) |
 | [**Shoalow**](https://github.com/niklas-heer/shoalow) | Deep-sea card game for 2 to 10 players. Bots fill the empty seats. [Play](https://shoalow.nheer.io/) |
 
