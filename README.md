@@ -46,7 +46,7 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | :--- | :--- |
 | [**Morrow**](https://github.com/morrow-lang/morrow) | Typed scripting language embedded in Zeile, Yearwood and Lithra. [Playground](https://morrow-lang.org/#game) · [Video](https://youtu.be/xMgkaCNFiqE) |
 | [**Yearwood**](https://github.com/niklas-heer/yearwood) | Experimental database. Branch the history and [replay a ticket sale](https://yearwood.nheer.io/#demo) after a bug fix. |
-| [**Lithra**](https://github.com/niklas-heer/lithra) | Builds bootable Linux systems from Morrow recipes. [How two VMs rebuild each other](https://nheer.com/projects/lithra/) |
+| [**Lithra**](https://github.com/niklas-heer/lithra) | [Compare two builds byte by byte](https://lithra.nheer.io/#demo) from a Morrow recipe. [How two VMs rebuild each other](https://nheer.com/projects/lithra/) |
 | [**Quirl**](https://github.com/niklas-heer/quirl) | Rust shell with Bash syntax and typed data. [Run a pipeline](https://www.quirl.dev/#try) · [Video](https://www.quirl.dev/#video) |
 | [**Kipferl**](https://github.com/niklas-heer/kipferl) | [Try a Python-style script](https://www.kipferl.dev/#try) and see how to ship it as one executable. [Video](https://www.kipferl.dev/#demo) |
 | [**speed-comparison**](https://github.com/niklas-heer/speed-comparison) | 75 ways to calculate π. [Timings and source code](https://speed-comparison.nheer.io/) · [Video](https://youtu.be/MXUVgy7btSo) |
@@ -73,11 +73,13 @@ I like small tools that work on plain text files. I write most of them in Rust o
 
 ### Infrastructure and automation
 
-- [**dotfiles**](https://github.com/niklas-heer/dotfiles) · macOS and Omarchy Linux, managed with chezmoi.
-- [**Homebrew tap**](https://github.com/niklas-heer/homebrew-tap) and [**Arch repository**](https://github.com/niklas-heer/arch-repo) · Packages for my tools.
-- [**Homelab**](https://nheer.com/projects/homelab/) · My family's apps on Hetzner Cloud, with Talos Linux, Pulumi and Argo CD.
-- [**nheer.com**](https://github.com/niklas-heer/nheer.io) · My blog and project catalogue, built with Astro, Cloudflare Workers and D1.
-- [**pocketcasts-stats**](https://github.com/niklas-heer/pocketcasts-stats) · My old Python script for logging podcast listening time in Airtable.
+| Project | Description |
+| :--- | :--- |
+| [**dotfiles**](https://github.com/niklas-heer/dotfiles) | [Switch between macOS and Omarchy](https://dotfiles.nheer.io/#demo) and see how I configure both with chezmoi. |
+| [**Arch repository**](https://github.com/niklas-heer/arch-repo) | [Find a package](https://packages.nheer.io/#demo) in my Arch repository or [Homebrew tap](https://github.com/niklas-heer/homebrew-tap) and copy the install command. |
+| [**Homelab**](https://nheer.com/projects/homelab/) | My family's apps on Hetzner Cloud, with Talos Linux, Pulumi and Argo CD. |
+| [**nheer.com**](https://github.com/niklas-heer/nheer.io) | My blog and project catalogue, built with Astro, Cloudflare Workers and D1. |
+| [**pocketcasts-stats**](https://github.com/niklas-heer/pocketcasts-stats) | My old Python script for logging podcast listening time in Airtable. |
 
 ### Selected writing
 
