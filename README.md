@@ -37,6 +37,7 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | [**Kindred**](https://github.com/niklas-heer/kindred) | Self-hosted family tree with photos, printable books and a daily quiz. [Explore the tree](https://kindred.nheer.io/) · [Video](https://youtu.be/UoeDqWzIjes) |
 | [**Sideporch**](https://github.com/niklas-heer/sideporch) | Self-hosted team chat in one Rust binary. [Try a thread and poll](https://sideporch.app/#try) · [Live server](https://sideporch-demo.fly.dev/) |
 | [**Takewise**](https://github.com/niklas-heer/takewise) | [Compare two takes](https://takewise.nheer.io/#demo) in this Mac voiceover app. I used it to narrate [its own video](https://youtu.be/6kujiHjqDhg). |
+| [**simpleShot**](https://github.com/niklas-heer/simpleShot) | [Crop a lighthouse or sailboat](https://simpleshot.nheer.io/#demo) on an illustrated desktop. A browser demo of my 2015 Linux screenshot tool. |
 | [**Spokn**](https://github.com/niklas-heer/spokn-tts) | Reads selected text aloud on macOS and highlights each word as it goes. [Listen along](https://spokn.nheer.io/#demo) |
 | [**Keywink**](https://github.com/niklas-heer/Keywink) | Keyboard launcher for macOS and [Omarchy](https://github.com/niklas-heer/omarchy-keywink). [Try the same keys on both desktops](https://keywink.nheer.io/#demo) |
 
@@ -82,6 +83,15 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | [**Homelab**](https://nheer.com/projects/homelab/) | My family's apps on Hetzner Cloud, with Talos Linux, Pulumi and Argo CD. |
 | [**nheer.com**](https://github.com/niklas-heer/nheer.io) | My blog and project catalogue, built with Astro, Cloudflare Workers and D1. |
 | [**pocketcasts-stats**](https://github.com/niklas-heer/pocketcasts-stats) | [Explore a fictional listening diary](https://pocketcasts-stats.nheer.io/#demo) based on my old Python script for Airtable. |
+
+### Experiments and talks
+
+| Project | Description |
+| :--- | :--- |
+| [**Learning R**](https://github.com/niklas-heer/learning-r) | [Draw 10 to 100,000 samples](https://learning-r.nheer.io/#demo), compare two runs and copy the R code. |
+| [**Talks**](https://github.com/niklas-heer/awesome-presentation) | [Browse 117 German slides](https://talks.nheer.io/#demo) on Git, C++ operators, Linux servers and the transaction pattern. |
+| [**DevOps Camp Compact 2016**](https://github.com/niklas-heer/dvocc16) | [Caddy and HTTPS](https://talks.nheer.io/#dvocc16) · Serving Markdown with automatic certificates. |
+| [**DevOps Camp 2017**](https://github.com/niklas-heer/dvoc17) | [Caddy in Docker](https://talks.nheer.io/#dvoc17) · Keeping the site and certificates across restarts. |
 
 ### Selected writing
 
