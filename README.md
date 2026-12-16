@@ -45,7 +45,7 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | Project | Description |
 | :--- | :--- |
 | [**Morrow**](https://github.com/morrow-lang/morrow) | Typed scripting language embedded in Zeile, Yearwood and Lithra. [Playground](https://morrow-lang.org/#game) · [Video](https://youtu.be/xMgkaCNFiqE) |
-| [**Yearwood**](https://github.com/niklas-heer/yearwood) | Experimental database. Branch the history and [replay a ticket sale](https://nheer.com/projects/yearwood/) after a bug fix. |
+| [**Yearwood**](https://github.com/niklas-heer/yearwood) | Experimental database. Branch the history and [replay a ticket sale](https://yearwood.nheer.io/#demo) after a bug fix. |
 | [**Lithra**](https://github.com/niklas-heer/lithra) | Builds bootable Linux systems from Morrow recipes. [How two VMs rebuild each other](https://nheer.com/projects/lithra/) |
 | [**Quirl**](https://github.com/niklas-heer/quirl) | Rust shell with Bash syntax, typed pipelines and Lua plugins. |
 | [**Kipferl**](https://github.com/niklas-heer/kipferl) | Turns a Python script written for PocketPy into a standalone executable. |
