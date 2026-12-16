@@ -36,7 +36,7 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | [**Focal**](https://github.com/niklas-heer/focal) | Markdown editor with word-level diffs and inline notes for coding agents. [Demo](https://focal.nheer.io/#demo) · [Video](https://youtu.be/RAGhqeU2rJ0) |
 | [**Kindred**](https://github.com/niklas-heer/kindred) | Self-hosted family tree with photos, printable books and a daily quiz. [Explore the tree](https://kindred.nheer.io/) · [Video](https://youtu.be/UoeDqWzIjes) |
 | [**Sideporch**](https://github.com/niklas-heer/sideporch) | Team chat in one Rust binary with Slack import and Lua automations. [Demo](https://sideporch-demo.fly.dev/) |
-| [**Takewise**](https://github.com/niklas-heer/takewise) | Mac voiceover app. I used it to narrate [its own video](https://youtu.be/6kujiHjqDhg). |
+| [**Takewise**](https://github.com/niklas-heer/takewise) | [Compare two takes](https://takewise.nheer.io/#demo) in this Mac voiceover app. I used it to narrate [its own video](https://youtu.be/6kujiHjqDhg). |
 | [**Spokn**](https://github.com/niklas-heer/spokn-tts) | Reads selected text aloud on macOS and highlights each word as it goes. |
 | [**Keywink**](https://github.com/niklas-heer/Keywink) | Keyboard launcher for macOS. The [Omarchy port](https://github.com/niklas-heer/omarchy-keywink) reads the same shortcuts. |
 
@@ -58,8 +58,8 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | [**tdx**](https://github.com/niklas-heer/tdx) | Terminal UI for the checkboxes in `todo.md`. Vim keys and JSON output. [Try it](https://tdx.nheer.io/#demo) · [Video](https://youtu.be/Z2-yN1zXzK4) |
 | [**zdeck**](https://github.com/niklas-heer/zdeck) | Completions, history search and a project task picker for Bash and Zsh. [Demo](https://zdeck.nheer.io/#demo) |
 | [**repot**](https://github.com/niklas-heer/repot) | Checks all your Git repositories at once. Only fast-forwards local branches. |
-| [**Sceno**](https://github.com/niklas-heer/sceno) | Architecture diagrams in KDL with automatic layout checks. [Examples](https://nheer.com/posts/2026/07/2026-07-19_diagrams-that-explain-themselves/) |
-| [**vrdx**](https://github.com/niklas-heer/vrdx) | Searchable engineering decisions in Markdown, with a record of what replaced what. |
+| [**Sceno**](https://github.com/niklas-heer/sceno) | [Repair a diagram](https://sceno.nheer.io/#demo) and see what changed in the KDL. [Examples](https://nheer.com/posts/2026/07/2026-07-19_diagrams-that-explain-themselves/) |
+| [**vrdx**](https://github.com/niklas-heer/vrdx) | [Trace a decision](https://vrdx.nheer.io/#demo) through its Markdown history and see why it was replaced. |
 | [**Slateyard**](https://github.com/niklas-heer/slateyard) | Runs coding agents in parallel, each with a task and a separate Git worktree. |
 | [**Latchrun**](https://github.com/niklas-heer/latchrun) | Gives approved commands only the secrets they need from 1Password or `pass`. |
 
