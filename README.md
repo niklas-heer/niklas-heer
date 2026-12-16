@@ -22,7 +22,7 @@ I'm an Engineering Manager at [Tradebyte](https://www.tradebyte.com), where I le
 I like small tools that work on plain text files. I write most of them in Rust or Go.
 
 <p align="center">
-  <a href="https://zeile.nheer.com/#studio"><img src="assets/zeile.webp" width="24%" alt="Try Zeile's file switcher in the browser"></a>
+  <a href="https://zeile.nheer.io/#studio"><img src="assets/zeile.webp" width="24%" alt="Build a Zeile plugin in the browser"></a>
   <a href="https://hafenkrone.heer.family/"><img src="assets/hafenkrone.jpg" width="24%" alt="Play Hafenkrone in German"></a>
   <a href="https://morrow-lang.org/#game"><img src="assets/morrow.png" width="24%" alt="Change a game rule in Morrow"></a>
   <a href="https://kindred-demo.niklas-heer.workers.dev"><img src="assets/kindred.webp" width="24%" alt="Explore Kindred's demo family tree"></a>
@@ -32,7 +32,7 @@ I like small tools that work on plain text files. I write most of them in Rust o
 
 | Project | Description |
 | :--- | :--- |
-| [**Zeile**](https://github.com/niklas-heer/zeile) | Native macOS and Linux editor with plugins written in Morrow. [Try it](https://zeile.nheer.com/#studio) · [Video](https://youtu.be/-THCfU3mV8U) |
+| [**Zeile**](https://github.com/niklas-heer/zeile) | Native macOS and Linux editor with plugins written in Morrow. [Try it](https://zeile.nheer.io/#studio) · [Video](https://youtu.be/-THCfU3mV8U) |
 | [**Focal**](https://github.com/niklas-heer/focal) | Markdown editor with word-level diffs and inline notes for coding agents. [Video](https://youtu.be/RAGhqeU2rJ0) |
 | [**Kindred**](https://github.com/niklas-heer/kindred) | Self-hosted family tree with photos, printable books and a daily quiz. [Demo](https://kindred-demo.niklas-heer.workers.dev) · [Video](https://youtu.be/UoeDqWzIjes) |
 | [**Sideporch**](https://github.com/niklas-heer/sideporch) | Team chat in one Rust binary with Slack import and Lua automations. [Demo](https://sideporch-demo.fly.dev/) |
