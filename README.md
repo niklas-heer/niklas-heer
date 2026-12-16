@@ -35,7 +35,7 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | [**Zeile**](https://github.com/niklas-heer/zeile) | Native macOS and Linux editor with plugins written in Morrow. [Try it](https://zeile.nheer.io/#studio) · [Video](https://youtu.be/-THCfU3mV8U) |
 | [**Focal**](https://github.com/niklas-heer/focal) | Markdown editor with word-level diffs and inline notes for coding agents. [Demo](https://focal.nheer.io/#demo) · [Video](https://youtu.be/RAGhqeU2rJ0) |
 | [**Kindred**](https://github.com/niklas-heer/kindred) | Self-hosted family tree with photos, printable books and a daily quiz. [Explore the tree](https://kindred.nheer.io/) · [Video](https://youtu.be/UoeDqWzIjes) |
-| [**Sideporch**](https://github.com/niklas-heer/sideporch) | Team chat in one Rust binary with Slack import and Lua automations. [Demo](https://sideporch-demo.fly.dev/) |
+| [**Sideporch**](https://github.com/niklas-heer/sideporch) | Self-hosted team chat in one Rust binary. [Try a thread and poll](https://sideporch.app/#try) · [Live server](https://sideporch-demo.fly.dev/) |
 | [**Takewise**](https://github.com/niklas-heer/takewise) | [Compare two takes](https://takewise.nheer.io/#demo) in this Mac voiceover app. I used it to narrate [its own video](https://youtu.be/6kujiHjqDhg). |
 | [**Spokn**](https://github.com/niklas-heer/spokn-tts) | Reads selected text aloud on macOS and highlights each word as it goes. |
 | [**Keywink**](https://github.com/niklas-heer/Keywink) | Keyboard launcher for macOS. The [Omarchy port](https://github.com/niklas-heer/omarchy-keywink) reads the same shortcuts. |
@@ -47,7 +47,7 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | [**Morrow**](https://github.com/morrow-lang/morrow) | Typed scripting language embedded in Zeile, Yearwood and Lithra. [Playground](https://morrow-lang.org/#game) · [Video](https://youtu.be/xMgkaCNFiqE) |
 | [**Yearwood**](https://github.com/niklas-heer/yearwood) | Experimental database. Branch the history and [replay a ticket sale](https://yearwood.nheer.io/#demo) after a bug fix. |
 | [**Lithra**](https://github.com/niklas-heer/lithra) | Builds bootable Linux systems from Morrow recipes. [How two VMs rebuild each other](https://nheer.com/projects/lithra/) |
-| [**Quirl**](https://github.com/niklas-heer/quirl) | Rust shell with Bash syntax, typed pipelines and Lua plugins. |
+| [**Quirl**](https://github.com/niklas-heer/quirl) | Rust shell with Bash syntax and typed data. [Run a pipeline](https://www.quirl.dev/#try) · [Video](https://www.quirl.dev/#video) |
 | [**Kipferl**](https://github.com/niklas-heer/kipferl) | [Try a Python-style script](https://www.kipferl.dev/#try) and see how to ship it as one executable. [Video](https://www.kipferl.dev/#demo) |
 | [**speed-comparison**](https://github.com/niklas-heer/speed-comparison) | 75 ways to calculate π. [Timings and source code](https://speed-comparison.nheer.io/) · [Video](https://youtu.be/MXUVgy7btSo) |
 
@@ -60,7 +60,7 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | [**repot**](https://github.com/niklas-heer/repot) | [Preview a sync](https://repot.nheer.io/#demo) across four Git repositories and see which ones can fast-forward. [Video](https://nheer.com/assets/projects/repot/demo.mp4) |
 | [**Sceno**](https://github.com/niklas-heer/sceno) | [Repair a diagram](https://sceno.nheer.io/#demo) and see what changed in the KDL. [Examples](https://nheer.com/posts/2026/07/2026-07-19_diagrams-that-explain-themselves/) |
 | [**vrdx**](https://github.com/niklas-heer/vrdx) | [Trace a decision](https://vrdx.nheer.io/#demo) through its Markdown history and see why it was replaced. |
-| [**Slateyard**](https://github.com/niklas-heer/slateyard) | Runs coding agents in parallel, each with a task and a separate Git worktree. |
+| [**Slateyard**](https://github.com/niklas-heer/slateyard) | Runs coding agents in parallel, each in a separate Git worktree. [Try the board](https://slateyard.nheer.io/#demo) |
 | [**Latchrun**](https://github.com/niklas-heer/latchrun) | Gives approved commands only the secrets they need from 1Password or `pass`. |
 
 ### Browser games
