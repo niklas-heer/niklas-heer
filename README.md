@@ -25,7 +25,7 @@ I like small tools that work on plain text files. I write most of them in Rust o
   <a href="https://zeile.nheer.io/#studio"><img src="assets/zeile.webp" width="24%" alt="Build a Zeile plugin in the browser"></a>
   <a href="https://hafenkrone.heer.family/"><img src="assets/hafenkrone.jpg" width="24%" alt="Play Hafenkrone in German"></a>
   <a href="https://morrow-lang.org/#game"><img src="assets/morrow.png" width="24%" alt="Change a game rule in Morrow"></a>
-  <a href="https://kindred-demo.niklas-heer.workers.dev"><img src="assets/kindred.webp" width="24%" alt="Explore Kindred's demo family tree"></a>
+  <a href="https://kindred.nheer.io/"><img src="assets/kindred.webp" width="24%" alt="Explore Kindred’s sample family tree"></a>
 </p>
 
 ### Editors and apps
@@ -34,7 +34,7 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | :--- | :--- |
 | [**Zeile**](https://github.com/niklas-heer/zeile) | Native macOS and Linux editor with plugins written in Morrow. [Try it](https://zeile.nheer.io/#studio) · [Video](https://youtu.be/-THCfU3mV8U) |
 | [**Focal**](https://github.com/niklas-heer/focal) | Markdown editor with word-level diffs and inline notes for coding agents. [Demo](https://focal.nheer.io/#demo) · [Video](https://youtu.be/RAGhqeU2rJ0) |
-| [**Kindred**](https://github.com/niklas-heer/kindred) | Self-hosted family tree with photos, printable books and a daily quiz. [Demo](https://kindred-demo.niklas-heer.workers.dev) · [Video](https://youtu.be/UoeDqWzIjes) |
+| [**Kindred**](https://github.com/niklas-heer/kindred) | Self-hosted family tree with photos, printable books and a daily quiz. [Explore the tree](https://kindred.nheer.io/) · [Video](https://youtu.be/UoeDqWzIjes) |
 | [**Sideporch**](https://github.com/niklas-heer/sideporch) | Team chat in one Rust binary with Slack import and Lua automations. [Demo](https://sideporch-demo.fly.dev/) |
 | [**Takewise**](https://github.com/niklas-heer/takewise) | Mac voiceover app. I used it to narrate [its own video](https://youtu.be/6kujiHjqDhg). |
 | [**Spokn**](https://github.com/niklas-heer/spokn-tts) | Reads selected text aloud on macOS and highlights each word as it goes. |
@@ -49,13 +49,13 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | [**Lithra**](https://github.com/niklas-heer/lithra) | Builds bootable Linux systems from Morrow recipes. [How two VMs rebuild each other](https://nheer.com/projects/lithra/) |
 | [**Quirl**](https://github.com/niklas-heer/quirl) | Rust shell with Bash syntax, typed pipelines and Lua plugins. |
 | [**Kipferl**](https://github.com/niklas-heer/kipferl) | Turns a Python script written for PocketPy into a standalone executable. |
-| [**speed-comparison**](https://github.com/niklas-heer/speed-comparison) | 75 ways to calculate π. [Timings and source code](https://speed-comparison.vercel.app/) · [Video](https://youtu.be/MXUVgy7btSo) |
+| [**speed-comparison**](https://github.com/niklas-heer/speed-comparison) | 75 ways to calculate π. [Timings and source code](https://speed-comparison.nheer.io/) · [Video](https://youtu.be/MXUVgy7btSo) |
 
 ### Developer tools
 
 | Project | Description |
 | :--- | :--- |
-| [**tdx**](https://github.com/niklas-heer/tdx) | Terminal UI for the checkboxes in `todo.md`. Vim keys and JSON output. [Video](https://youtu.be/Z2-yN1zXzK4) |
+| [**tdx**](https://github.com/niklas-heer/tdx) | Terminal UI for the checkboxes in `todo.md`. Vim keys and JSON output. [Try it](https://tdx.nheer.io/#demo) · [Video](https://youtu.be/Z2-yN1zXzK4) |
 | [**zdeck**](https://github.com/niklas-heer/zdeck) | Completions, history search and a project task picker for Bash and Zsh. [Demo](https://zdeck.nheer.io/#demo) |
 | [**repot**](https://github.com/niklas-heer/repot) | Checks all your Git repositories at once. Only fast-forwards local branches. |
 | [**Sceno**](https://github.com/niklas-heer/sceno) | Architecture diagrams in KDL with automatic layout checks. [Examples](https://nheer.com/posts/2026/07/2026-07-19_diagrams-that-explain-themselves/) |
