@@ -56,7 +56,7 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | Project | Description |
 | :--- | :--- |
 | [**tdx**](https://github.com/niklas-heer/tdx) | Terminal UI for the checkboxes in `todo.md`. Vim keys and JSON output. [Video](https://youtu.be/Z2-yN1zXzK4) |
-| [**zdeck**](https://github.com/niklas-heer/zdeck) | Completions, history search and a project task picker for Bash and Zsh. [Demo](https://zdeck.nheer.com/) |
+| [**zdeck**](https://github.com/niklas-heer/zdeck) | Completions, history search and a project task picker for Bash and Zsh. [Demo](https://zdeck.nheer.io/#demo) |
 | [**repot**](https://github.com/niklas-heer/repot) | Checks all your Git repositories at once. Only fast-forwards local branches. |
 | [**Sceno**](https://github.com/niklas-heer/sceno) | Architecture diagrams in KDL with automatic layout checks. [Examples](https://nheer.com/posts/2026/07/2026-07-19_diagrams-that-explain-themselves/) |
 | [**vrdx**](https://github.com/niklas-heer/vrdx) | Searchable engineering decisions in Markdown, with a record of what replaced what. |
