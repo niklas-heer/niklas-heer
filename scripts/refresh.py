@@ -4,6 +4,7 @@
 # ///
 """Run with 'uv run scripts/refresh.py' and an authenticated GitHub CLI."""
 
+from datetime import datetime, timezone
 import html
 import json
 from pathlib import Path
@@ -13,6 +14,8 @@ from urllib.parse import quote
 import xml.etree.ElementTree as ET
 
 import yaml
+
+from activity_card import render_cards
 
 
 README = Path(__file__).resolve().parents[1] / "README.md"
@@ -148,6 +151,14 @@ def main():
         ["curl", "-fsS", "--max-time", "20", "--retry", "2", f"{SITE}/rss.xml"]
     )
     updated = replace(current, render(projects, activity(projects), feed, current.split(START)[0]))
+    alt = render_cards(github, README.parent / "assets", datetime.now(timezone.utc).date())
+    picture = (
+        '<picture>\n'
+        '  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.png">\n'
+        f'  <img src="assets/activity-light.png" width="100%" alt="{alt}">\n'
+        '</picture>\n\n'
+    )
+    updated = updated.replace(START + "\n", START + "\n" + picture)
     if updated != current:
         README.write_text(updated)
         print("Updated profile activity")

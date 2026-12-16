@@ -88,6 +88,11 @@ I like small tools that work on plain text files. I write most of them in Rust o
 ### Recent activity
 
 <!-- activity:start -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.png">
+  <img src="assets/activity-light.png" width="100%" alt="Public GitHub activity from 2026-09-23 through 2026-12-15. 3,015 commits, 148 pull requests, 2 reviews and 13 issues across 40 repositories, 10 outside my account. 111 followers.">
+</picture>
+
 | On GitHub | [28 public projects](https://nheer.com/projects/) |
 | :--- | :--- |
 | Recent commits | [dotfiles](https://github.com/niklas-heer/dotfiles) · [Hafenkrone](https://github.com/niklas-heer/hafenkrone) · [nheer.com](https://github.com/niklas-heer/nheer.io) |

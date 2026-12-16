@@ -25,9 +25,9 @@ jobs:
         run: uv run scripts/refresh.py
       - name: Publish changes
         run: |
-          git diff --check -- README.md
-          if git diff --quiet -- README.md; then exit 0; fi
+          git diff --check -- README.md assets/activity-light.png assets/activity-dark.png
+          if git diff --quiet -- README.md assets/activity-light.png assets/activity-dark.png; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "docs(profile): refresh recent activity" -- README.md
+          git commit -m "docs(profile): refresh recent activity" -- README.md assets/activity-light.png assets/activity-dark.png
           git push origin HEAD:master
