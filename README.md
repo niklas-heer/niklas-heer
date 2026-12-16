@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://nheer.com/">Website</a> ·
-  <a href="https://nheer.com/projects/">Projects</a> ·
+  <a href="https://nheer.io/?v=1">Project catalogue</a> ·
   <a href="https://nheer.com/posts/">Writing</a> ·
   <a href="https://nheer.com/reading/">Reading</a> ·
   <a href="https://www.youtube.com/@NiklasHeer">YouTube</a> ·
