@@ -68,8 +68,8 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | Project | Description |
 | :--- | :--- |
 | [**Hafenkrone**](https://github.com/niklas-heer/hafenkrone) | A peaceful island city builder I made for my dad's iPad. [Play in German](https://hafenkrone.heer.family/) |
-| [**Overhead Overdrive**](https://github.com/niklas-heer/overhead-overdrive) | Race an overhead projector through my old school. [Play](https://overhead-overdrive.vercel.app/) · [The story](https://nheer.com/posts/2026/09/2026-09-04_projector-racing/) |
-| [**Shoalow**](https://github.com/niklas-heer/shoalow) | Deep-sea card game for 2 to 10 players. Bots fill the empty seats. [Play](https://shoalow.fly.dev/) |
+| [**Overhead Overdrive**](https://github.com/niklas-heer/overhead-overdrive) | Race an overhead projector through my old school. [Play](https://overhead-overdrive.niklas-heer.workers.dev/) · [The story](https://nheer.com/posts/2026/09/2026-09-04_projector-racing/) |
+| [**Shoalow**](https://github.com/niklas-heer/shoalow) | Deep-sea card game for 2 to 10 players. Bots fill the empty seats. [Play](https://shoalow.niklas-heer.workers.dev/) |
 
 ### Infrastructure and automation
 
