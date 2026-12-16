@@ -38,6 +38,8 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | [**Sideporch**](https://github.com/niklas-heer/sideporch) | Self-hosted team chat in one Rust binary. [Try a thread and poll](https://sideporch.app/#try) · [Live server](https://sideporch-demo.fly.dev/) |
 | [**Takewise**](https://github.com/niklas-heer/takewise) | [Compare two takes](https://takewise.nheer.io/#demo) in this Mac voiceover app. I used it to narrate [its own video](https://youtu.be/6kujiHjqDhg). |
 | [**simpleShot**](https://github.com/niklas-heer/simpleShot) | [Crop a lighthouse or sailboat](https://simpleshot.nheer.io/#demo) on an illustrated desktop. A browser demo of my 2015 Linux screenshot tool. |
+| [**PIN Generator**](https://github.com/niklas-heer/pin-generator) | [Encrypt or decrypt a PIN locally](https://pin.nheer.io/#demo) with digit-by-digit modulo-10 math and a printable card preview. |
+| [**Google Tasks Evolved**](https://github.com/niklas-heer/Google-Tasks-Evolved) | [Try the simulated Chrome popup](https://tasks-evolved.nheer.io/#demo) and watch the unfinished-task badge update across all lists. |
 | [**Spokn**](https://github.com/niklas-heer/spokn-tts) | Reads selected text aloud on macOS and highlights each word as it goes. [Listen along](https://spokn.nheer.io/#demo) |
 | [**Keywink**](https://github.com/niklas-heer/Keywink) | Keyboard launcher for macOS and [Omarchy](https://github.com/niklas-heer/omarchy-keywink). [Try the same keys on both desktops](https://keywink.nheer.io/#demo) |
 
@@ -64,6 +66,7 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | [**vrdx**](https://github.com/niklas-heer/vrdx) | [Trace a decision](https://vrdx.nheer.io/#demo) through its Markdown history and see why it was replaced. |
 | [**Slateyard**](https://github.com/niklas-heer/slateyard) | Runs coding agents in parallel, each in a separate Git worktree. [Try the board](https://slateyard.nheer.io/#demo) |
 | [**Latchrun**](https://github.com/niklas-heer/latchrun) | Gives approved commands only the secrets they need from 1Password or `pass`. [Try a session](https://latchrun.nheer.io/#demo) |
+| [**PHP7 Compatibility Checker**](https://github.com/niklas-heer/php7-compatibility-checker) | [Scan sample PHP 5 files](https://php7-check.nheer.io/#demo) across three migration tools and preview the PHP 7 fixes. |
 
 ### Browser games
 
