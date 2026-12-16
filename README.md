@@ -57,6 +57,7 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | :--- | :--- |
 | [**tdx**](https://github.com/niklas-heer/tdx) | Terminal UI for the checkboxes in `todo.md`. Vim keys and JSON output. [Try it](https://tdx.nheer.io/#demo) · [Video](https://youtu.be/Z2-yN1zXzK4) |
 | [**zdeck**](https://github.com/niklas-heer/zdeck) | Completions, history search and a project task picker for Bash and Zsh. [Demo](https://zdeck.nheer.io/#demo) |
+| [**Project Name Generator**](https://github.com/niklas-heer/project-name-generator) | [Compare three suggestions](https://names.nheer.io/#demo) and try different registry checks in a simulated naming session. |
 | [**repot**](https://github.com/niklas-heer/repot) | [Preview a sync](https://repot.nheer.io/#demo) across four Git repositories and see which ones can fast-forward. [Video](https://nheer.com/assets/projects/repot/demo.mp4) |
 | [**Sceno**](https://github.com/niklas-heer/sceno) | [Repair a diagram](https://sceno.nheer.io/#demo) and see what changed in the KDL. [Examples](https://nheer.com/posts/2026/07/2026-07-19_diagrams-that-explain-themselves/) |
 | [**vrdx**](https://github.com/niklas-heer/vrdx) | [Trace a decision](https://vrdx.nheer.io/#demo) through its Markdown history and see why it was replaced. |
@@ -67,6 +68,7 @@ I like small tools that work on plain text files. I write most of them in Rust o
 
 | Project | Description |
 | :--- | :--- |
+| [**The Lost Son**](https://github.com/niklas-heer/the-lost-son) | [Play our 2018 Global Game Jam entry](https://son-game.nheer.io/#demo). A teleport goes wrong on the way to work. |
 | [**Hafenkrone**](https://github.com/niklas-heer/hafenkrone) | A peaceful island city builder I made for my dad's iPad. [Play in German or English](https://hafenkrone.heer.family/) |
 | [**Overhead Overdrive**](https://github.com/niklas-heer/overhead-overdrive) | Race an overhead projector through my old school. [Play](https://overhead-overdrive.nheer.io/) · [The story](https://nheer.com/posts/2026/09/2026-09-04_projector-racing/) |
 | [**Shoalow**](https://github.com/niklas-heer/shoalow) | Deep-sea card game for 2 to 10 players. Bots fill the empty seats. [Play](https://shoalow.nheer.io/) |
@@ -79,7 +81,7 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | [**Arch repository**](https://github.com/niklas-heer/arch-repo) | [Find a package](https://packages.nheer.io/#demo) in my Arch repository or [Homebrew tap](https://github.com/niklas-heer/homebrew-tap) and copy the install command. |
 | [**Homelab**](https://nheer.com/projects/homelab/) | My family's apps on Hetzner Cloud, with Talos Linux, Pulumi and Argo CD. |
 | [**nheer.com**](https://github.com/niklas-heer/nheer.io) | My blog and project catalogue, built with Astro, Cloudflare Workers and D1. |
-| [**pocketcasts-stats**](https://github.com/niklas-heer/pocketcasts-stats) | My old Python script for logging podcast listening time in Airtable. |
+| [**pocketcasts-stats**](https://github.com/niklas-heer/pocketcasts-stats) | [Explore a fictional listening diary](https://pocketcasts-stats.nheer.io/#demo) based on my old Python script for Airtable. |
 
 ### Selected writing
 
