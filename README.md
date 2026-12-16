@@ -37,8 +37,8 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | [**Kindred**](https://github.com/niklas-heer/kindred) | Self-hosted family tree with photos, printable books and a daily quiz. [Explore the tree](https://kindred.nheer.io/) · [Video](https://youtu.be/UoeDqWzIjes) |
 | [**Sideporch**](https://github.com/niklas-heer/sideporch) | Self-hosted team chat in one Rust binary. [Try a thread and poll](https://sideporch.app/#try) · [Live server](https://sideporch-demo.fly.dev/) |
 | [**Takewise**](https://github.com/niklas-heer/takewise) | [Compare two takes](https://takewise.nheer.io/#demo) in this Mac voiceover app. I used it to narrate [its own video](https://youtu.be/6kujiHjqDhg). |
-| [**Spokn**](https://github.com/niklas-heer/spokn-tts) | Reads selected text aloud on macOS and highlights each word as it goes. |
-| [**Keywink**](https://github.com/niklas-heer/Keywink) | Keyboard launcher for macOS. The [Omarchy port](https://github.com/niklas-heer/omarchy-keywink) reads the same shortcuts. |
+| [**Spokn**](https://github.com/niklas-heer/spokn-tts) | Reads selected text aloud on macOS and highlights each word as it goes. [Listen along](https://spokn.nheer.io/#demo) |
+| [**Keywink**](https://github.com/niklas-heer/Keywink) | Keyboard launcher for macOS and [Omarchy](https://github.com/niklas-heer/omarchy-keywink). [Try the same keys on both desktops](https://keywink.nheer.io/#demo) |
 
 ### Languages and systems
 
@@ -61,7 +61,7 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | [**Sceno**](https://github.com/niklas-heer/sceno) | [Repair a diagram](https://sceno.nheer.io/#demo) and see what changed in the KDL. [Examples](https://nheer.com/posts/2026/07/2026-07-19_diagrams-that-explain-themselves/) |
 | [**vrdx**](https://github.com/niklas-heer/vrdx) | [Trace a decision](https://vrdx.nheer.io/#demo) through its Markdown history and see why it was replaced. |
 | [**Slateyard**](https://github.com/niklas-heer/slateyard) | Runs coding agents in parallel, each in a separate Git worktree. [Try the board](https://slateyard.nheer.io/#demo) |
-| [**Latchrun**](https://github.com/niklas-heer/latchrun) | Gives approved commands only the secrets they need from 1Password or `pass`. |
+| [**Latchrun**](https://github.com/niklas-heer/latchrun) | Gives approved commands only the secrets they need from 1Password or `pass`. [Try a session](https://latchrun.nheer.io/#demo) |
 
 ### Browser games
 
