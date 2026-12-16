@@ -95,7 +95,7 @@ I like small tools that work on plain text files. I write most of them in Rust o
 <!-- activity:start -->
 | On GitHub | [28 public projects](https://nheer.com/projects/) |
 | :--- | :--- |
-| Recent commits | [dotfiles](https://github.com/niklas-heer/dotfiles) · [Hafenkrone](https://github.com/niklas-heer/hafenkrone) · [nheer.com](https://github.com/niklas-heer/nheer.io) |
-| Releases | [Zeile v1.6.0](https://github.com/niklas-heer/zeile/releases/tag/v1.6.0) · [Morrow v1.4.1](https://github.com/morrow-lang/morrow/releases/tag/v1.4.1) |
+| Recent commits | [Lithra](https://github.com/niklas-heer/lithra) · [Latchrun](https://github.com/niklas-heer/latchrun) · [Sceno](https://github.com/niklas-heer/sceno) |
+| Releases | [Sceno v0.5.3](https://github.com/niklas-heer/sceno/releases/tag/v0.5.3) · [Sideporch v0.7.4](https://github.com/niklas-heer/sideporch/releases/tag/v0.7.4) |
 | Videos | [Zeile](https://youtu.be/-THCfU3mV8U) · [Morrow](https://youtu.be/xMgkaCNFiqE) |
 <!-- activity:end -->
