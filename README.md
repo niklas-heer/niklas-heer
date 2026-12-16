@@ -33,7 +33,7 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | Project | Description |
 | :--- | :--- |
 | [**Zeile**](https://github.com/niklas-heer/zeile) | Native macOS and Linux editor with plugins written in Morrow. [Try it](https://zeile.nheer.io/#studio) · [Video](https://youtu.be/-THCfU3mV8U) |
-| [**Focal**](https://github.com/niklas-heer/focal) | Markdown editor with word-level diffs and inline notes for coding agents. [Video](https://youtu.be/RAGhqeU2rJ0) |
+| [**Focal**](https://github.com/niklas-heer/focal) | Markdown editor with word-level diffs and inline notes for coding agents. [Demo](https://focal.nheer.io/#demo) · [Video](https://youtu.be/RAGhqeU2rJ0) |
 | [**Kindred**](https://github.com/niklas-heer/kindred) | Self-hosted family tree with photos, printable books and a daily quiz. [Demo](https://kindred-demo.niklas-heer.workers.dev) · [Video](https://youtu.be/UoeDqWzIjes) |
 | [**Sideporch**](https://github.com/niklas-heer/sideporch) | Team chat in one Rust binary with Slack import and Lua automations. [Demo](https://sideporch-demo.fly.dev/) |
 | [**Takewise**](https://github.com/niklas-heer/takewise) | Mac voiceover app. I used it to narrate [its own video](https://youtu.be/6kujiHjqDhg). |
@@ -68,8 +68,8 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | Project | Description |
 | :--- | :--- |
 | [**Hafenkrone**](https://github.com/niklas-heer/hafenkrone) | A peaceful island city builder I made for my dad's iPad. [Play in German](https://hafenkrone.heer.family/) |
-| [**Overhead Overdrive**](https://github.com/niklas-heer/overhead-overdrive) | Race an overhead projector through my old school. [Play](https://overhead-overdrive.niklas-heer.workers.dev/) · [The story](https://nheer.com/posts/2026/09/2026-09-04_projector-racing/) |
-| [**Shoalow**](https://github.com/niklas-heer/shoalow) | Deep-sea card game for 2 to 10 players. Bots fill the empty seats. [Play](https://shoalow.niklas-heer.workers.dev/) |
+| [**Overhead Overdrive**](https://github.com/niklas-heer/overhead-overdrive) | Race an overhead projector through my old school. [Play](https://overhead-overdrive.nheer.io/) · [The story](https://nheer.com/posts/2026/09/2026-09-04_projector-racing/) |
+| [**Shoalow**](https://github.com/niklas-heer/shoalow) | Deep-sea card game for 2 to 10 players. Bots fill the empty seats. [Play](https://shoalow.nheer.io/) |
 
 ### Infrastructure and automation
 
