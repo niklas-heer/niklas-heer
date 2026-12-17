@@ -113,9 +113,10 @@ You can try 34 of my projects in your browser at [**nheer.io**](https://nheer.io
 </picture>
 
 <!-- activity:start -->
-| On GitHub | [28 public projects](https://nheer.com/projects/) |
+| On GitHub | [31 public projects](https://nheer.com/projects/) |
 | :--- | :--- |
-| Recent commits | [Lithra](https://github.com/niklas-heer/lithra) · [Latchrun](https://github.com/niklas-heer/latchrun) · [Sceno](https://github.com/niklas-heer/sceno) |
-| Releases | [Sceno v0.5.3](https://github.com/niklas-heer/sceno/releases/tag/v0.5.3) · [Sideporch v0.7.4](https://github.com/niklas-heer/sideporch/releases/tag/v0.7.4) |
+| Recent commits | [Lithra](https://github.com/niklas-heer/lithra) · [Slateyard](https://github.com/niklas-heer/slateyard) · [Hafenkrone](https://github.com/niklas-heer/hafenkrone) |
+| Releases | [Slateyard v0.1.3](https://github.com/niklas-heer/slateyard/releases/tag/v0.1.3) · [repot v0.4.6](https://github.com/niklas-heer/repot/releases/tag/v0.4.6) |
 | Videos | [Zeile](https://youtu.be/-THCfU3mV8U) · [Morrow](https://youtu.be/xMgkaCNFiqE) |
+| Posts | [Fourteen years on GitHub, and forty-six repositories archived in one night](https://nheer.com/posts/2026/12/2026-12-17_fourteen-years-of-repositories/) |
 <!-- activity:end -->
