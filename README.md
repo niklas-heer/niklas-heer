@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://nheer.com/">Website</a> ·
-  <a href="https://nheer.io/?v=1">Project catalogue</a> ·
+  <a href="https://nheer.io/">Project catalogue</a> ·
   <a href="https://nheer.com/posts/">Writing</a> ·
   <a href="https://nheer.com/reading/">Reading</a> ·
   <a href="https://www.youtube.com/@NiklasHeer">YouTube</a> ·
@@ -20,6 +20,8 @@
 I'm an Engineering Manager at [Tradebyte](https://www.tradebyte.com), where I lead the team building our internal developer platform on AWS and Kubernetes.
 
 I like small tools that work on plain text files. I write most of them in Rust or Go.
+
+You can try 34 of my projects in your browser at [**nheer.io**](https://nheer.io/). Preview live demos in a floating window, collect Explorer Passport stamps, or switch to Deck mode and draw projects like a card game.
 
 <p align="center">
   <a href="https://zeile.nheer.io/#studio"><img src="assets/zeile.webp" width="24%" alt="Build a Zeile plugin in the browser"></a>
@@ -84,7 +86,8 @@ I like small tools that work on plain text files. I write most of them in Rust o
 | [**dotfiles**](https://github.com/niklas-heer/dotfiles) | [Switch between macOS and Omarchy](https://dotfiles.nheer.io/#demo) and see how I configure both with chezmoi. |
 | [**Arch repository**](https://github.com/niklas-heer/arch-repo) | [Find a package](https://packages.nheer.io/#demo) in my Arch repository or [Homebrew tap](https://github.com/niklas-heer/homebrew-tap) and copy the install command. |
 | [**Homelab**](https://nheer.com/projects/homelab/) | My family's apps on Hetzner Cloud, with Talos Linux, Pulumi and Argo CD. |
-| [**nheer.com**](https://github.com/niklas-heer/nheer.io) | My blog and project catalogue, built with Astro, Cloudflare Workers and D1. |
+| [**nheer.io**](https://github.com/niklas-heer/project-sites) | Interactive catalogue for 34 browser demos, with floating previews, an Explorer Passport and a Card Table mode. [Explore nheer.io](https://nheer.io/) |
+| [**nheer.com**](https://github.com/niklas-heer/nheer.io) | My blog and project write-ups, built with Astro, Cloudflare Workers and D1. |
 | [**pocketcasts-stats**](https://github.com/niklas-heer/pocketcasts-stats) | [Explore a fictional listening diary](https://pocketcasts-stats.nheer.io/#demo) based on my old Python script for Airtable. |
 
 ### Experiments and talks
