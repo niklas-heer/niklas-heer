@@ -115,8 +115,8 @@ You can try 34 of my projects in your browser at [**nheer.io**](https://nheer.io
 <!-- activity:start -->
 | On GitHub | [31 public projects](https://nheer.com/projects/) |
 | :--- | :--- |
-| Recent commits | [Lithra](https://github.com/niklas-heer/lithra) · [Morrow](https://github.com/morrow-lang/morrow) · [zdeck](https://github.com/niklas-heer/zdeck) |
-| Releases | [Slateyard v0.1.3](https://github.com/niklas-heer/slateyard/releases/tag/v0.1.3) · [repot v0.4.6](https://github.com/niklas-heer/repot/releases/tag/v0.4.6) |
+| Recent commits | [Morrow](https://github.com/morrow-lang/morrow) · [dotfiles](https://github.com/niklas-heer/dotfiles) · [nheer Arch Repo](https://github.com/niklas-heer/arch-repo) |
+| Releases | [Morrow v1.5.0](https://github.com/morrow-lang/morrow/releases/tag/v1.5.0) · [zdeck v1.2.0](https://github.com/niklas-heer/zdeck/releases/tag/v1.2.0) |
 | Videos | [Zeile](https://youtu.be/-THCfU3mV8U) · [Morrow](https://youtu.be/xMgkaCNFiqE) |
 | Posts | [Rebuilding context-mode in Rust, and why I stopped](https://nheer.com/posts/2026/12/2026-12-17_context-mode-rs/) · [Fourteen years on GitHub, and forty-six repositories archived in one night](https://nheer.com/posts/2026/12/2026-12-17_fourteen-years-of-repositories/) |
 <!-- activity:end -->
