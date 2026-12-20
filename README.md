@@ -115,8 +115,8 @@ You can try 34 of my projects in your browser at [**nheer.io**](https://nheer.io
 <!-- activity:start -->
 | On GitHub | [31 public projects](https://nheer.com/projects/) |
 | :--- | :--- |
-| Recent commits | [Morrow](https://github.com/morrow-lang/morrow) · [dotfiles](https://github.com/niklas-heer/dotfiles) · [nheer Arch Repo](https://github.com/niklas-heer/arch-repo) |
-| Releases | [Morrow v1.5.0](https://github.com/morrow-lang/morrow/releases/tag/v1.5.0) · [zdeck v1.2.0](https://github.com/niklas-heer/zdeck/releases/tag/v1.2.0) |
+| Recent commits | [Lithra](https://github.com/niklas-heer/lithra) · [Morrow](https://github.com/morrow-lang/morrow) · [nheer.com](https://github.com/niklas-heer/nheer.io) |
+| Releases | [Speed comparison v2026.12.19](https://github.com/niklas-heer/speed-comparison/releases/tag/v2026.12.19) · [Morrow v1.5.0](https://github.com/morrow-lang/morrow/releases/tag/v1.5.0) |
 | Videos | [Zeile](https://youtu.be/-THCfU3mV8U) · [Morrow](https://youtu.be/xMgkaCNFiqE) |
-| Posts | [Rebuilding context-mode in Rust, and why I stopped](https://nheer.com/posts/2026/12/2026-12-17_context-mode-rs/) · [Fourteen years on GitHub, and forty-six repositories archived in one night](https://nheer.com/posts/2026/12/2026-12-17_fourteen-years-of-repositories/) |
+| Posts | [How a young language earns trust](https://nheer.com/posts/2026/12/2026-12-20_proving-morrow-with-kani/) · [How Hafenkrone got its own graphics engine](https://nheer.com/posts/2026/12/2026-12-19_hafenkrone-engine/) |
 <!-- activity:end -->
