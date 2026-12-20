@@ -60,7 +60,7 @@ You can try 35 of my projects in your browser at [**nheer.io**](https://nheer.io
 
 | Project | Description |
 | :--- | :--- |
-| [**Litze**](https://github.com/niklas-heer/litze) | [Combine two edits](https://litze.nheer.io/#demo) that each meet a six-second deadline but together take nine. |
+| [**Litze**](https://github.com/niklas-heer/litze) | [Combine two edits](https://litze.nheer.io/#demo) that make a warehouse ship the same order twice, then try the fix. |
 | [**tdx**](https://github.com/niklas-heer/tdx) | Terminal UI for the checkboxes in `todo.md`. Vim keys and JSON output. [Try it](https://tdx.nheer.io/#demo) · [Video](https://youtu.be/Z2-yN1zXzK4) |
 | [**zdeck**](https://github.com/niklas-heer/zdeck) | Completions, history search and a project task picker for Bash and Zsh. [Demo](https://zdeck.nheer.io/#demo) |
 | [**Project Name Generator**](https://github.com/niklas-heer/project-name-generator) | [Compare three suggestions](https://names.nheer.io/#demo) and try different registry checks in a simulated naming session. |
