@@ -21,7 +21,7 @@ I'm an Engineering Manager at [Tradebyte](https://www.tradebyte.com), where I le
 
 I like small tools that work on plain text files. I write most of them in Rust or Go.
 
-You can try 34 of my projects in your browser at [**nheer.io**](https://nheer.io/). Preview live demos in a floating window, collect Explorer Passport stamps, or switch to Deck mode and draw projects like a card game.
+You can try 35 of my projects in your browser at [**nheer.io**](https://nheer.io/). Preview live demos in a floating window, collect Explorer Passport stamps, or switch to Deck mode and draw projects like a card game.
 
 <p align="center">
   <a href="https://zeile.nheer.io/#studio"><img src="assets/zeile.webp" width="24%" alt="Build a Zeile plugin in the browser"></a>
@@ -60,6 +60,7 @@ You can try 34 of my projects in your browser at [**nheer.io**](https://nheer.io
 
 | Project | Description |
 | :--- | :--- |
+| [**Litze**](https://github.com/niklas-heer/litze) | [Combine two edits](https://litze.nheer.io/#demo) that each meet a six-second deadline but together take nine. |
 | [**tdx**](https://github.com/niklas-heer/tdx) | Terminal UI for the checkboxes in `todo.md`. Vim keys and JSON output. [Try it](https://tdx.nheer.io/#demo) · [Video](https://youtu.be/Z2-yN1zXzK4) |
 | [**zdeck**](https://github.com/niklas-heer/zdeck) | Completions, history search and a project task picker for Bash and Zsh. [Demo](https://zdeck.nheer.io/#demo) |
 | [**Project Name Generator**](https://github.com/niklas-heer/project-name-generator) | [Compare three suggestions](https://names.nheer.io/#demo) and try different registry checks in a simulated naming session. |
@@ -86,7 +87,7 @@ You can try 34 of my projects in your browser at [**nheer.io**](https://nheer.io
 | [**dotfiles**](https://github.com/niklas-heer/dotfiles) | [Switch between macOS and Omarchy](https://dotfiles.nheer.io/#demo) and see how I configure both with chezmoi. |
 | [**Arch repository**](https://github.com/niklas-heer/arch-repo) | [Find a package](https://packages.nheer.io/#demo) in my Arch repository or [Homebrew tap](https://github.com/niklas-heer/homebrew-tap) and copy the install command. |
 | [**Homelab**](https://nheer.com/projects/homelab/) | My family's apps on Hetzner Cloud, with Talos Linux, Pulumi and Argo CD. |
-| [**nheer.io**](https://github.com/niklas-heer/project-sites) | Interactive catalogue for 34 browser demos, with floating previews, an Explorer Passport and a Card Table mode. [Explore nheer.io](https://nheer.io/) |
+| [**nheer.io**](https://github.com/niklas-heer/project-sites) | Interactive catalogue for 35 browser demos, with floating previews, an Explorer Passport and a Card Table mode. [Explore nheer.io](https://nheer.io/) |
 | [**nheer.com**](https://github.com/niklas-heer/nheer.io) | My blog and project write-ups, built with Astro, Cloudflare Workers and D1. |
 | [**pocketcasts-stats**](https://github.com/niklas-heer/pocketcasts-stats) | [Explore a fictional listening diary](https://pocketcasts-stats.nheer.io/#demo) based on my old Python script for Airtable. |
 
