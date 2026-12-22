@@ -116,7 +116,7 @@ You can try 35 of my projects in your browser at [**nheer.io**](https://nheer.io
 <!-- activity:start -->
 | On GitHub | [32 public projects](https://nheer.com/projects/) |
 | :--- | :--- |
-| Recent commits | [Speed comparison](https://github.com/niklas-heer/speed-comparison) · [Sceno](https://github.com/niklas-heer/sceno) · [Litze](https://github.com/niklas-heer/litze) |
+| Recent commits | [Lithra](https://github.com/niklas-heer/lithra) · [Quirl](https://github.com/niklas-heer/quirl) · [Litze](https://github.com/niklas-heer/litze) |
 | Releases | [Sceno v0.6.2](https://github.com/niklas-heer/sceno/releases/tag/v0.6.2) · [Sideporch v0.7.8](https://github.com/niklas-heer/sideporch/releases/tag/v0.7.8) |
 | Videos | [Zeile](https://youtu.be/-THCfU3mV8U) · [Morrow](https://youtu.be/xMgkaCNFiqE) |
 | Posts | [How a young language earns trust](https://nheer.com/posts/2026/12/2026-12-20_proving-morrow-with-kani/) · [How Hafenkrone got its own graphics engine](https://nheer.com/posts/2026/12/2026-12-19_hafenkrone-engine/) |
