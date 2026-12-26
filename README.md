@@ -116,8 +116,8 @@ You can try 35 of my projects in your browser at [**nheer.io**](https://nheer.io
 <!-- activity:start -->
 | On GitHub | [32 public projects](https://nheer.com/projects/) |
 | :--- | :--- |
-| Recent commits | [dotfiles](https://github.com/niklas-heer/dotfiles) · [Takewise](https://github.com/niklas-heer/takewise) · [nheer.com](https://github.com/niklas-heer/nheer.io) |
-| Releases | [Takewise v0.4.0](https://github.com/niklas-heer/takewise/releases/tag/v0.4.0) · [Slateyard v0.1.4](https://github.com/niklas-heer/slateyard/releases/tag/v0.1.4) |
+| Recent commits | [nheer Arch Repo](https://github.com/niklas-heer/arch-repo) · [Zeile](https://github.com/niklas-heer/zeile) · [Morrow](https://github.com/morrow-lang/morrow) |
+| Releases | [Morrow v1.6.0](https://github.com/morrow-lang/morrow/releases/tag/v1.6.0) · [Sideporch v0.8.2](https://github.com/niklas-heer/sideporch/releases/tag/v0.8.2) |
 | Videos | [Zeile](https://youtu.be/-THCfU3mV8U) · [Morrow](https://youtu.be/xMgkaCNFiqE) |
 | Posts | [How a young language earns trust](https://nheer.com/posts/2026/12/2026-12-20_proving-morrow-with-kani/) · [How Hafenkrone got its own graphics engine](https://nheer.com/posts/2026/12/2026-12-19_hafenkrone-engine/) |
 <!-- activity:end -->
