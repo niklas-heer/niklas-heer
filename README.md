@@ -116,8 +116,8 @@ You can try 35 of my projects in your browser at [**nheer.io**](https://nheer.io
 <!-- activity:start -->
 | On GitHub | [30 public projects](https://nheer.com/projects/) |
 | :--- | :--- |
-| Recent commits | [Kindred](https://github.com/niklas-heer/kindred) · [nheer Arch Repo](https://github.com/niklas-heer/arch-repo) · [tdx](https://github.com/niklas-heer/tdx) |
-| Releases | [Kindred v2.9.0](https://github.com/niklas-heer/kindred/releases/tag/v2.9.0) · [tdx v1.0.0](https://github.com/niklas-heer/tdx/releases/tag/v1.0.0) |
+| Recent commits | [Hafenkrone](https://github.com/niklas-heer/hafenkrone) · [Keywink](https://github.com/niklas-heer/Keywink) · [Zeile](https://github.com/niklas-heer/zeile) |
+| Releases | [Zeile v1.8.0](https://github.com/niklas-heer/zeile/releases/tag/v1.8.0) · [Spokn v0.5.0](https://github.com/niklas-heer/spokn-tts/releases/tag/v0.5.0) |
 | Videos | [Zeile](https://youtu.be/-THCfU3mV8U) · [Morrow](https://youtu.be/xMgkaCNFiqE) |
 | Posts | [How a young language earns trust](https://nheer.com/posts/2026/12/2026-12-20_proving-morrow-with-kani/) · [How Hafenkrone got its own graphics engine](https://nheer.com/posts/2026/12/2026-12-19_hafenkrone-engine/) |
 <!-- activity:end -->
