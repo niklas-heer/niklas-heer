@@ -50,6 +50,7 @@ You can try 35 of my projects in your browser at [**nheer.io**](https://nheer.io
 | Project | Description |
 | :--- | :--- |
 | [**Morrow**](https://github.com/morrow-lang/morrow) | Typed scripting language embedded in Zeile, Yearwood and Lithra. [Playground](https://morrow-lang.org/#game) · [Video](https://youtu.be/xMgkaCNFiqE) |
+| [**Besuch**](https://github.com/morrow-lang/besuch) | Run a Morrow script from GitHub and choose what it may do. [Switch its permissions](https://besuch.nheer.io/#demo) and watch the danger change. |
 | [**Yearwood**](https://github.com/niklas-heer/yearwood) | Experimental database. Branch the history and [replay a ticket sale](https://yearwood.nheer.io/#demo) after a bug fix. |
 | [**Lithra**](https://github.com/niklas-heer/lithra) | [Compare two builds byte by byte](https://lithra.nheer.io/#demo) from a Morrow recipe. [How two VMs rebuild each other](https://nheer.com/projects/lithra/) |
 | [**Quirl**](https://github.com/niklas-heer/quirl) | Rust shell with Bash syntax and typed data. [Run a pipeline](https://www.quirl.dev/#try) · [Video](https://www.quirl.dev/#video) |
