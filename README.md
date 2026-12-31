@@ -14,7 +14,7 @@
   <a href="https://www.youtube.com/@NiklasHeer">YouTube</a> ·
   <a href="https://linkedin.com/in/niklas-heer-b89364b8">LinkedIn</a> ·
   <a href="https://bsky.app/profile/nheer.bsky.social">Bluesky</a> ·
-  <a href="https://twitter.com/niklas_heer">X</a>
+  <a href="https://x.com/niklas_heer">X</a>
 </p>
 
 I'm an Engineering Manager at [Tradebyte](https://www.tradebyte.com), where I lead the team building our internal developer platform on AWS and Kubernetes.
