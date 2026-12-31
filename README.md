@@ -21,7 +21,7 @@ I'm an Engineering Manager at [Tradebyte](https://www.tradebyte.com), where I le
 
 I like small tools that work on plain text files. I write most of them in Rust or Go.
 
-You can try 35 of my projects in your browser at [**nheer.io**](https://nheer.io/). Preview live demos in a floating window, collect Explorer Passport stamps, or switch to Deck mode and draw projects like a card game.
+You can try 36 of my projects in your browser at [**nheer.io**](https://nheer.io/). Preview live demos in a floating window, collect Explorer Passport stamps, or switch to Deck mode and draw projects like a card game.
 
 <p align="center">
   <a href="https://zeile.nheer.io/#studio"><img src="assets/zeile.webp" width="24%" alt="Build a Zeile plugin in the browser"></a>
@@ -55,7 +55,7 @@ You can try 35 of my projects in your browser at [**nheer.io**](https://nheer.io
 | [**Lithra**](https://github.com/niklas-heer/lithra) | [Compare two builds byte by byte](https://lithra.nheer.io/#demo) from a Morrow recipe. [How two VMs rebuild each other](https://nheer.com/projects/lithra/) |
 | [**Quirl**](https://github.com/niklas-heer/quirl) | Rust shell with Bash syntax and typed data. [Run a pipeline](https://www.quirl.dev/#try) · [Video](https://www.quirl.dev/#video) |
 | [**Kipferl**](https://github.com/niklas-heer/kipferl) | [Try a Python-style script](https://www.kipferl.dev/#try) and see how to ship it as one executable. [Video](https://www.kipferl.dev/#demo) |
-| [**speed-comparison**](https://github.com/niklas-heer/speed-comparison) | 75 ways to calculate π. [Timings and source code](https://speed-comparison.nheer.io/) · [Video](https://youtu.be/MXUVgy7btSo) |
+| [**speed-comparison**](https://github.com/niklas-heer/speed-comparison) | 86 ways to calculate π. [Timings and source code](https://speed-comparison.nheer.io/) · [Video](https://youtu.be/MXUVgy7btSo) |
 
 ### Developer tools
 
@@ -88,7 +88,7 @@ You can try 35 of my projects in your browser at [**nheer.io**](https://nheer.io
 | [**dotfiles**](https://github.com/niklas-heer/dotfiles) | [Switch between macOS and Omarchy](https://dotfiles.nheer.io/#demo) and see how I configure both with chezmoi. |
 | [**Arch repository**](https://github.com/niklas-heer/arch-repo) | [Find a package](https://packages.nheer.io/#demo) in my Arch repository or [Homebrew tap](https://github.com/niklas-heer/homebrew-tap) and copy the install command. |
 | [**Homelab**](https://nheer.com/projects/homelab/) | My family's apps on Hetzner Cloud, with Talos Linux, Pulumi and Argo CD. |
-| [**nheer.io**](https://github.com/niklas-heer/project-sites) | Interactive catalogue for 35 browser demos, with floating previews, an Explorer Passport and a Card Table mode. [Explore nheer.io](https://nheer.io/) |
+| [**nheer.io**](https://github.com/niklas-heer/project-sites) | Interactive catalogue for 36 browser demos, with floating previews, an Explorer Passport and a Card Table mode. [Explore nheer.io](https://nheer.io/) |
 | [**nheer.com**](https://github.com/niklas-heer/nheer.io) | My blog and project write-ups, built with Astro, Cloudflare Workers and D1. |
 | [**pocketcasts-stats**](https://github.com/niklas-heer/pocketcasts-stats) | [Explore a fictional listening diary](https://pocketcasts-stats.nheer.io/#demo) based on my old Python script for Airtable. |
 
