@@ -117,8 +117,8 @@ You can try 36 of my projects in your browser at [**nheer.io**](https://nheer.io
 <!-- activity:start -->
 | On GitHub | [31 public projects](https://nheer.com/projects/) |
 | :--- | :--- |
-| Recent commits | [dotfiles](https://github.com/niklas-heer/dotfiles) · [nheer Arch Repo](https://github.com/niklas-heer/arch-repo) · [Besuch](https://github.com/morrow-lang/besuch) |
-| Releases | [Besuch v0.6.0](https://github.com/morrow-lang/besuch/releases/tag/v0.6.0) · [Quirl v0.9.2](https://github.com/niklas-heer/quirl/releases/tag/v0.9.2) |
+| Recent commits | [nheer Arch Repo](https://github.com/niklas-heer/arch-repo) · [Besuch](https://github.com/morrow-lang/besuch) · [Kipferl](https://github.com/niklas-heer/kipferl) |
+| Releases | [Besuch v0.7.0](https://github.com/morrow-lang/besuch/releases/tag/v0.7.0) · [Kipferl v0.11.1](https://github.com/niklas-heer/kipferl/releases/tag/v0.11.1) |
 | Videos | [Zeile](https://youtu.be/-THCfU3mV8U) · [Morrow](https://youtu.be/xMgkaCNFiqE) |
 | Posts | [How a young language earns trust](https://nheer.com/posts/2026/12/2026-12-20_proving-morrow-with-kani/) · [How Hafenkrone got its own graphics engine](https://nheer.com/posts/2026/12/2026-12-19_hafenkrone-engine/) |
 <!-- activity:end -->
